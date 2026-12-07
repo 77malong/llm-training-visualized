@@ -1,0 +1,346 @@
+{
+  "fps": 30,
+  "frames": 2516,
+  "silent": false,
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "显卡之间怎样传数据？",
+      "narration": "这段视频讲显卡之间的发送和接收。我们先从四台机器中的一台开始，放大其中的两张卡。",
+      "captions": [
+        {
+          "text": "这段视频讲显卡之间的发送和接收。",
+          "startMs": 292.375,
+          "endMs": 2675.832,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们先从四台机器中的一台开始，",
+          "startMs": 3155.5,
+          "endMs": 5401.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "放大其中的两张卡。",
+          "startMs": 5581.375,
+          "endMs": 6884.332,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 248
+    },
+    {
+      "id": "buffers",
+      "title": "发送缓冲区 → 接收缓冲区",
+      "narration": "零号卡的发送缓冲区里有两个数，三和六。一号卡准备了两个位置，用来接收这份数据。这里的空格表示还没收到。",
+      "captions": [
+        {
+          "text": "零号卡的发送缓冲区里有两个数，",
+          "startMs": 292.375,
+          "endMs": 2908.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三和六。",
+          "startMs": 3141.958,
+          "endMs": 3713.999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号卡准备了两个位置，",
+          "startMs": 4193.625,
+          "endMs": 5708.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "用来接收这份数据。",
+          "startMs": 5867.375,
+          "endMs": 6990.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里的空格表示还没收到。",
+          "startMs": 7477.541,
+          "endMs": 9214.832,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 248,
+      "frames": 318
+    },
+    {
+      "id": "transfer",
+      "title": "GPU 0 发送，GPU 1 接收",
+      "narration": "零号卡向一号卡发送数组。一号卡从零号卡接收，把数据写进自己的接收缓冲区。两个数到齐以后，一号卡就能使用三和六；零号卡原来的数组也还在。",
+      "captions": [
+        {
+          "text": "零号卡向一号卡发送数组。",
+          "startMs": 292.375,
+          "endMs": 2358.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号卡从零号卡接收，",
+          "startMs": 2837.708,
+          "endMs": 4352.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把数据写进自己的接收缓冲区。",
+          "startMs": 4585.583,
+          "endMs": 6513.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两个数到齐以后，",
+          "startMs": 6990.25,
+          "endMs": 8049.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号卡就能使用三和六；",
+          "startMs": 8346.166000000001,
+          "endMs": 9882.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号卡原来的数组也还在。",
+          "startMs": 10147.041,
+          "endMs": 11778.374,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 566,
+      "frames": 394
+    },
+    {
+      "id": "match",
+      "title": "说清楚发给谁、从谁接收",
+      "narration": "这一次，发送方指定目标是一号，接收方指定来源是零号。两边还要约定一致的数据类型和数量。等接收完成，一号卡后面的计算才能使用这份数据。",
+      "captions": [
+        {
+          "text": "这一次，",
+          "startMs": 292.375,
+          "endMs": 800.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "发送方指定目标是一号，",
+          "startMs": 1108.0410000000002,
+          "endMs": 2633.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "接收方指定来源是零号。",
+          "startMs": 2919.5,
+          "endMs": 4508.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两边还要约定一致的数据类型和数量。",
+          "startMs": 4977.541,
+          "endMs": 7625.832,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "等接收完成，",
+          "startMs": 8113.125,
+          "endMs": 9066.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号卡后面的计算才能使用这份数据。",
+          "startMs": 9405.5,
+          "endMs": 11587.707,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 960,
+      "frames": 389
+    },
+    {
+      "id": "group",
+      "title": "八卡通信组里，只有 0 → 1 在传",
+      "narration": "把画面拉回八张卡。卡片上的编号是这次通信组里的编号，也叫 rank。刚才只演示零号发给一号，其他卡没有参与这条消息。画面的箭头表示逻辑通信，实际走哪条连接由系统决定。",
+      "captions": [
+        {
+          "text": "把画面拉回八张卡。",
+          "startMs": 292.375,
+          "endMs": 1775.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "卡片上的编号是这次通信组里的编号，",
+          "startMs": 2244.5,
+          "endMs": 4585.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也叫 rank。",
+          "startMs": 4744.5,
+          "endMs": 5517.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "刚才只演示零号发给一号，",
+          "startMs": 5994.5,
+          "endMs": 7647.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "其他卡没有参与这条消息。",
+          "startMs": 7943.625,
+          "endMs": 9469.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "画面的箭头表示逻辑通信，",
+          "startMs": 9956.375,
+          "endMs": 11789,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "实际走哪条连接由系统决定。",
+          "startMs": 12159.75,
+          "endMs": 14193.666,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1349,
+      "frames": 467
+    },
+    {
+      "id": "pipeline",
+      "title": "训练中：流水线阶段之间传激活",
+      "narration": "训练时，流水线可以把模型的不同层放在不同的卡上。前一阶段算出激活，发给后一阶段；后一阶段收到后，才能继续前向计算。画面里的两个数只是缩小的示例。",
+      "captions": [
+        {
+          "text": "训练时，",
+          "startMs": 292.375,
+          "endMs": 1002.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "流水线可以把模型的不同层放在不同的卡上。",
+          "startMs": 1319.916,
+          "endMs": 4296.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "前一阶段算出激活，",
+          "startMs": 4765.666,
+          "endMs": 6100.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "发给后一阶段；",
+          "startMs": 6248.708,
+          "endMs": 7085.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "后一阶段收到后，",
+          "startMs": 7414,
+          "endMs": 8452.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "才能继续前向计算。",
+          "startMs": 8600.416,
+          "endMs": 9765.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "画面里的两个数只是缩小的示例。",
+          "startMs": 10252.958,
+          "endMs": 12445.749,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1816,
+      "frames": 415
+    },
+    {
+      "id": "refs",
+      "title": "参考资料",
+      "narration": "这一例参考流水线并行论文，以及固定版本的训练代码。它只说明一次发送和接收，不代表完整训练过程。",
+      "captions": [
+        {
+          "text": "这一例参考流水线并行论文，",
+          "startMs": 292.375,
+          "endMs": 2294.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "以及固定版本的训练代码。",
+          "startMs": 2612.291,
+          "endMs": 4233.0830000000005,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "它只说明一次发送和接收，",
+          "startMs": 4712.708,
+          "endMs": 6630.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "不代表完整训练过程。",
+          "startMs": 6884.333,
+          "endMs": 8123.708,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 2231,
+      "frames": 285
+    }
+  ],
+  "transfer": {
+    "start": 575,
+    "finish": 776,
+    "src": 0,
+    "dst": 1,
+    "values": [
+      3,
+      6
+    ]
+  }
+}

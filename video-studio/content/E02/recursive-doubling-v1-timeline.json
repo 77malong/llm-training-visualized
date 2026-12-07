@@ -1,0 +1,1239 @@
+{
+  "fps": 30,
+  "frames": 4184,
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "递归加倍 All-Reduce",
+      "narration": "这段视频讲递归加倍全归约。还是八张卡，每卡两个数。我们看它怎样通过三轮交换，让每张卡都拿到两个位置的总和。",
+      "captions": [
+        {
+          "text": "这段视频讲递归加倍全归约。",
+          "startMs": 292.375,
+          "endMs": 2411.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "还是八张卡，",
+          "startMs": 2880.083,
+          "endMs": 3716.958,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每卡两个数。",
+          "startMs": 3981.791,
+          "endMs": 4723.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们看它怎样通过三轮交换，",
+          "startMs": 5200,
+          "endMs": 7149.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "让每张卡都拿到两个位置的总和。",
+          "startMs": 7477.541,
+          "endMs": 9458.5,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 325
+    },
+    {
+      "id": "why",
+      "title": "每轮换一个伙伴，合并双方已有的结果",
+      "narration": "每张卡先找一个伙伴，互换数组，再各自在卡内相加。下一轮，换一个伙伴，把已经算出的部分和继续交换。这样，每张卡汇总的数据来源，就从一张变成两张、四张，最后八张。",
+      "captions": [
+        {
+          "text": "每张卡先找一个伙伴，",
+          "startMs": 292.375,
+          "endMs": 1669.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "互换数组，",
+          "startMs": 1955.5,
+          "endMs": 2686.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再各自在卡内相加。",
+          "startMs": 2940.666,
+          "endMs": 4148.3330000000005,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "下一轮，",
+          "startMs": 4627.958,
+          "endMs": 5199.999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "换一个伙伴，",
+          "startMs": 5464.833,
+          "endMs": 6163.999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把已经算出的部分和继续交换。",
+          "startMs": 6502.958,
+          "endMs": 8399.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这样，",
+          "startMs": 8886.458,
+          "endMs": 9310.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡汇总的数据来源，",
+          "startMs": 9649.166,
+          "endMs": 11269.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就从一张变成两张、四张，",
+          "startMs": 11450,
+          "endMs": 13674.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "最后八张。",
+          "startMs": 13865.25,
+          "endMs": 14553.833,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 325,
+      "frames": 477
+    },
+    {
+      "id": "r1",
+      "title": "第 1 轮 · 0↔1　2↔3　4↔5　6↔7",
+      "narration": "第一轮，零号和一号配对，二号和三号配对，另外四张卡也两两配对。画面把伙伴放在上下两排，表示逻辑通信关系。双方互相发送自己的两个数。零号卡内，第一格，一加二，得到三；第二格，十加二十，得到三十。一号卡也在自己卡内相加，得到同样的结果。其他三对同时完成。",
+      "captions": [
+        {
+          "text": "第一轮，",
+          "startMs": 292.375,
+          "endMs": 779.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号和一号配对，",
+          "startMs": 980.916,
+          "endMs": 2093.2070000000003,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "二号和三号配对，",
+          "startMs": 2411,
+          "endMs": 3597.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "另外四张卡也两两配对。",
+          "startMs": 3872.875,
+          "endMs": 5546.624,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "画面把伙伴放在上下两排，",
+          "startMs": 6015.666,
+          "endMs": 7869.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "表示逻辑通信关系。",
+          "startMs": 8134.333,
+          "endMs": 9363.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "双方互相发送自己的两个数。",
+          "startMs": 9850.416,
+          "endMs": 11661.875,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号卡内，",
+          "startMs": 12138.541,
+          "endMs": 12848.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第一格，",
+          "startMs": 13081.375,
+          "endMs": 13589.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一加二，",
+          "startMs": 13844.083,
+          "endMs": 14426.708,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三；",
+          "startMs": 14627.958,
+          "endMs": 15168.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第二格，",
+          "startMs": 15422.458,
+          "endMs": 15888.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "十加二十，",
+          "startMs": 16068.625,
+          "endMs": 16884.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三十。",
+          "startMs": 17053.833,
+          "endMs": 17731.75,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号卡也在自己卡内相加，",
+          "startMs": 18219.083,
+          "endMs": 19903.374,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到同样的结果。",
+          "startMs": 20104.666,
+          "endMs": 21015.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "其他三对同时完成。",
+          "startMs": 21502.958,
+          "endMs": 22943.624,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 802,
+      "frames": 729
+    },
+    {
+      "id": "r2",
+      "title": "第 2 轮 · 0↔2　1↔3　4↔6　5↔7",
+      "narration": "第二轮，零号换成和二号交换，一号找三号，四号找六号，五号找七号。双方互相发送上一轮的部分和。零号卡内，第一格，三加七，得到十；第二格，三十加七十，得到一百。两边分别包含零、一号和二、三号的数据，来源没有重复。现在，每张卡都有四张卡的部分和。",
+      "captions": [
+        {
+          "text": "第二轮，",
+          "startMs": 292.375,
+          "endMs": 800.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号换成和二号交换，",
+          "startMs": 1044.5,
+          "endMs": 2633.457,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号找三号，",
+          "startMs": 2961.875,
+          "endMs": 3819.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "四号找六号，",
+          "startMs": 4105.916,
+          "endMs": 5038.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "五号找七号。",
+          "startMs": 5239.416,
+          "endMs": 5970.332,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "双方互相发送上一轮的部分和。",
+          "startMs": 6450,
+          "endMs": 8388.541000000001,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号卡内，",
+          "startMs": 8875.833,
+          "endMs": 9585.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第一格，",
+          "startMs": 9786.875,
+          "endMs": 10284.75,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三加七，",
+          "startMs": 10422.458,
+          "endMs": 11068.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到十；",
+          "startMs": 11291.083,
+          "endMs": 11863.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第二格，",
+          "startMs": 12085.583,
+          "endMs": 12594.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三十加七十，",
+          "startMs": 12827.125,
+          "endMs": 13812.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到一百。",
+          "startMs": 13981.791,
+          "endMs": 14575,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两边分别包含零、一号和二、三号的数据，",
+          "startMs": 15062.291,
+          "endMs": 18738.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "来源没有重复。",
+          "startMs": 18992.375,
+          "endMs": 19977.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "现在，",
+          "startMs": 20464.833,
+          "endMs": 20930.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡都有四张卡的部分和。",
+          "startMs": 21269.916,
+          "endMs": 23060.166,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1531,
+      "frames": 732
+    },
+    {
+      "id": "r3",
+      "title": "第 3 轮 · 0↔4　1↔5　2↔6　3↔7",
+      "narration": "第三轮，零号和四号交换，一号和五号，二号和六号，三号和七号。双方互相发送四张卡的部分和。零号卡内，第一格，十加二十六，得到三十六；第二格，一百加二百六十，得到三百六十。伙伴也在本地完成相加，八张卡都拿到了完整数组。",
+      "captions": [
+        {
+          "text": "第三轮，",
+          "startMs": 292.375,
+          "endMs": 885.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号和四号交换，",
+          "startMs": 1108.0410000000002,
+          "endMs": 2326.249,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号和五号，",
+          "startMs": 2622.875,
+          "endMs": 3459.75,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "二号和六号，",
+          "startMs": 3788.125,
+          "endMs": 4720.375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三号和七号。",
+          "startMs": 4879.25,
+          "endMs": 5811.457,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "双方互相发送四张卡的部分和。",
+          "startMs": 6291.083,
+          "endMs": 8526.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号卡内，",
+          "startMs": 9002.958,
+          "endMs": 9712.708,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第一格，",
+          "startMs": 9935.166,
+          "endMs": 10485.999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "十加二十六，",
+          "startMs": 10666.083,
+          "endMs": 11439.374,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三十六；",
+          "startMs": 11608.916,
+          "endMs": 12371.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第二格，",
+          "startMs": 12657.625,
+          "endMs": 13144.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一百加二百六十，",
+          "startMs": 13367.375,
+          "endMs": 14469.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三百六十。",
+          "startMs": 14627.958,
+          "endMs": 15634.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "伙伴也在本地完成相加，",
+          "startMs": 16121.625,
+          "endMs": 17615.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八张卡都拿到了完整数组。",
+          "startMs": 17933.041,
+          "endMs": 19617.375,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 2263,
+      "frames": 630
+    },
+    {
+      "id": "result",
+      "title": "三轮之后：八张卡都拿到 [36, 360]",
+      "narration": "所以，这里不需要再单独广播。每轮双方都接收、都相加，三轮之后结果就齐了。递归加倍，翻倍的是每张卡覆盖的数据来源，传的数组始终只有两个数。",
+      "captions": [
+        {
+          "text": "所以，",
+          "startMs": 292.375,
+          "endMs": 747.875,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里不需要再单独广播。",
+          "startMs": 1139.833,
+          "endMs": 2432.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每轮双方都接收、都相加，",
+          "startMs": 2911.875,
+          "endMs": 4839.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三轮之后结果就齐了。",
+          "startMs": 5051.708,
+          "endMs": 6587.708,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "递归加倍，",
+          "startMs": 7064.416,
+          "endMs": 7774.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "翻倍的是每张卡覆盖的数据来源，",
+          "startMs": 8070.75,
+          "endMs": 10316.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "传的数组始终只有两个数。",
+          "startMs": 10591.958,
+          "endMs": 12498.707,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 2893,
+      "frames": 415
+    },
+    {
+      "id": "cost",
+      "title": "少轮次的代价：每轮都传整个数组、各卡都计算",
+      "narration": "算一下这次的开销。每轮八张卡各发送一次，三轮共二十四次发送，传了四十八个数。每张卡每轮做两次加法，全体一共四十八次。轮次少，但每轮都要传完整数组，因此不能只看轮数，就说它一定更快。",
+      "captions": [
+        {
+          "text": "算一下这次的开销。",
+          "startMs": 292.375,
+          "endMs": 1404.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每轮八张卡各发送一次，",
+          "startMs": 1884.333,
+          "endMs": 3611,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三轮共二十四次发送，",
+          "startMs": 3907.625,
+          "endMs": 5380.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "传了四十八个数。",
+          "startMs": 5549.583,
+          "endMs": 6481.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡每轮做两次加法，",
+          "startMs": 6958.458,
+          "endMs": 8791.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "全体一共四十八次。",
+          "startMs": 8981.791,
+          "endMs": 10295.332,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "轮次少，",
+          "startMs": 10772.041,
+          "endMs": 11471.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "但每轮都要传完整数组，",
+          "startMs": 11799.583,
+          "endMs": 13197.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "因此不能只看轮数，",
+          "startMs": 13515.666,
+          "endMs": 14956.332,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就说它一定更快。",
+          "startMs": 15178.833,
+          "endMs": 16163.957,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 3308,
+      "frames": 526
+    },
+    {
+      "id": "refs",
+      "title": "参考论文与固定代码",
+      "narration": "算法依据来自这篇集体通信论文，配对和本地相加对照屏幕上的固定版本代码。这里演示八个逻辑参与者，没有运行实际训练或性能测试。",
+      "captions": [
+        {
+          "text": "算法依据来自这篇集体通信论文，",
+          "startMs": 292.375,
+          "endMs": 2654.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "配对和本地相加对照屏幕上的固定版本代码。",
+          "startMs": 3067.791,
+          "endMs": 5906.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里演示八个逻辑参与者，",
+          "startMs": 6386.458,
+          "endMs": 7848.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "没有运行实际训练或性能测试。",
+          "startMs": 8134.333,
+          "endMs": 10284.75,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 3834,
+      "frames": 350
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "mask": 1,
+      "from": 802,
+      "morphEnd": 856,
+      "send": 1098,
+      "arrive": 1166,
+      "sum0": 1257,
+      "sum1": 1334,
+      "before": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          4,
+          40
+        ],
+        [
+          5,
+          50
+        ],
+        [
+          6,
+          60
+        ],
+        [
+          7,
+          70
+        ],
+        [
+          8,
+          80
+        ]
+      ],
+      "after": [
+        [
+          3,
+          30
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          7,
+          70
+        ],
+        [
+          7,
+          70
+        ],
+        [
+          11,
+          110
+        ],
+        [
+          11,
+          110
+        ],
+        [
+          15,
+          150
+        ],
+        [
+          15,
+          150
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "oldGroups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "round": 2,
+      "mask": 2,
+      "from": 1531,
+      "morphEnd": 1585,
+      "send": 1725,
+      "arrive": 1797,
+      "sum0": 1887,
+      "sum1": 1968,
+      "before": [
+        [
+          3,
+          30
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          7,
+          70
+        ],
+        [
+          7,
+          70
+        ],
+        [
+          11,
+          110
+        ],
+        [
+          11,
+          110
+        ],
+        [
+          15,
+          150
+        ],
+        [
+          15,
+          150
+        ]
+      ],
+      "after": [
+        [
+          10,
+          100
+        ],
+        [
+          10,
+          100
+        ],
+        [
+          10,
+          100
+        ],
+        [
+          10,
+          100
+        ],
+        [
+          26,
+          260
+        ],
+        [
+          26,
+          260
+        ],
+        [
+          26,
+          260
+        ],
+        [
+          26,
+          260
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "oldGroups": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    {
+      "round": 3,
+      "mask": 4,
+      "from": 2263,
+      "morphEnd": 2317,
+      "send": 2452,
+      "arrive": 2533,
+      "sum0": 2634,
+      "sum1": 2732,
+      "before": [
+        [
+          10,
+          100
+        ],
+        [
+          10,
+          100
+        ],
+        [
+          10,
+          100
+        ],
+        [
+          10,
+          100
+        ],
+        [
+          26,
+          260
+        ],
+        [
+          26,
+          260
+        ],
+        [
+          26,
+          260
+        ],
+        [
+          26,
+          260
+        ]
+      ],
+      "after": [
+        [
+          36,
+          360
+        ],
+        [
+          36,
+          360
+        ],
+        [
+          36,
+          360
+        ],
+        [
+          36,
+          360
+        ],
+        [
+          36,
+          360
+        ],
+        [
+          36,
+          360
+        ],
+        [
+          36,
+          360
+        ],
+        [
+          36,
+          360
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "oldGroups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    }
+  ]
+}

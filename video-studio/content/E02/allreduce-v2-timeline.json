@@ -1,0 +1,328 @@
+{
+  "fps": 30,
+  "frames": 2494,
+  "scenes": [
+    {
+      "id": "intro",
+      "narration": "八张卡，各有一个数。我们用三轮交换，让每张卡都算出总和。先看零号卡和一号卡。",
+      "captions": [
+        {
+          "text": "八张卡，",
+          "startMs": 602.625,
+          "endMs": 1352.624,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "各有一个数。",
+          "startMs": 1721.041,
+          "endMs": 2431.5820000000003,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们用三轮交换，",
+          "startMs": 3026.333,
+          "endMs": 4328.957,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "让每张卡都算出总和。",
+          "startMs": 4710.541,
+          "endMs": 6236.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "先看零号卡和一号卡。",
+          "startMs": 6842.125,
+          "endMs": 8934.208,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 326
+    },
+    {
+      "id": "send",
+      "narration": "零号卡把一发给一号卡，一号卡同时把二发回来。发出去的是副本，自己的数还留着。",
+      "captions": [
+        {
+          "text": "零号卡把一发给一号卡，",
+          "startMs": 602.625,
+          "endMs": 2326.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号卡同时把二发回来。",
+          "startMs": 2707.875,
+          "endMs": 4563.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "发出去的是副本，",
+          "startMs": 5171.041,
+          "endMs": 6368.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "自己的数还留着。",
+          "startMs": 6789.458,
+          "endMs": 7947.375,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 326,
+      "frames": 296
+    },
+    {
+      "id": "add",
+      "narration": "数据收到以后，就在各自的卡里相加。零号卡算一加二，一号卡算二加一，两边都得到三。",
+      "captions": [
+        {
+          "text": "数据收到以后，",
+          "startMs": 602.625,
+          "endMs": 1892.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就在各自的卡里相加。",
+          "startMs": 2076.333,
+          "endMs": 3642.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号卡算一加二，",
+          "startMs": 4250,
+          "endMs": 5605.249,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号卡算二加一，",
+          "startMs": 6026.333,
+          "endMs": 7355.249,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两边都得到三。",
+          "startMs": 7710.541,
+          "endMs": 8750,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 622,
+      "frames": 321
+    },
+    {
+      "id": "round1",
+      "narration": "其他卡也两两交换。第一轮结束，每张卡都合并了两张卡的数据。",
+      "captions": [
+        {
+          "text": "其他卡也两两交换。",
+          "startMs": 602.625,
+          "endMs": 2286.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第一轮结束，",
+          "startMs": 2894.75,
+          "endMs": 3802.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡都合并了两张卡的数据。",
+          "startMs": 4210.541,
+          "endMs": 6763.166,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 943,
+      "frames": 261
+    },
+    {
+      "id": "round2",
+      "narration": "第二轮，换个伙伴。零号卡和二号卡交换，把三和七相加，得到十。其他卡也一样。现在，每张卡都有四张卡的合计。",
+      "captions": [
+        {
+          "text": "第二轮，",
+          "startMs": 602.625,
+          "endMs": 1194.75,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "换个伙伴。",
+          "startMs": 1550,
+          "endMs": 2247.375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号卡和二号卡交换，",
+          "startMs": 2855.25,
+          "endMs": 4723.707,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把三和七相加，",
+          "startMs": 5026.333,
+          "endMs": 6236.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到十。",
+          "startMs": 6460.541,
+          "endMs": 7131.582,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "其他卡也一样。",
+          "startMs": 7736.833,
+          "endMs": 8947.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "现在，",
+          "startMs": 9552.625,
+          "endMs": 10184.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡都有四张卡的合计。",
+          "startMs": 10605.25,
+          "endMs": 12697.375,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1204,
+      "frames": 439
+    },
+    {
+      "id": "round3",
+      "narration": "第三轮，上下两排交换。零号卡把十发出去，收到四号卡的二十六，在卡里相加，得到三十六。其他卡也都得到三十六。",
+      "captions": [
+        {
+          "text": "第三轮，",
+          "startMs": 602.625,
+          "endMs": 1300,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "上下两排交换。",
+          "startMs": 1642.125,
+          "endMs": 3076.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号卡把十发出去，",
+          "startMs": 3684.208,
+          "endMs": 5315.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "收到四号卡的二十六，",
+          "startMs": 5552.625,
+          "endMs": 7092.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "在卡里相加，",
+          "startMs": 7460.541,
+          "endMs": 8460.541000000001,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三十六。",
+          "startMs": 8684.207999999999,
+          "endMs": 9526.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "其他卡也都得到三十六。",
+          "startMs": 10131.583,
+          "endMs": 12171.041,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1643,
+      "frames": 423
+    },
+    {
+      "id": "end",
+      "narration": "你看，结果是在每张卡里算出来的。三轮之后，八张卡都包含全部输入的贡献。这种做法叫递归倍增，是实现全归约的一种算法。",
+      "captions": [
+        {
+          "text": "你看，",
+          "startMs": 602.625,
+          "endMs": 1168.4160000000002,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "结果是在每张卡里算出来的。",
+          "startMs": 1642.125,
+          "endMs": 3431.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三轮之后，",
+          "startMs": 4026.333,
+          "endMs": 4960.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八张卡都包含全部输入的贡献。",
+          "startMs": 5381.583,
+          "endMs": 7710.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这种做法叫递归倍增，",
+          "startMs": 8315.791000000001,
+          "endMs": 10131.582,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "是实现全归约的一种算法。",
+          "startMs": 10328.958,
+          "endMs": 12315.791,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 2066,
+      "frames": 428
+    }
+  ]
+}

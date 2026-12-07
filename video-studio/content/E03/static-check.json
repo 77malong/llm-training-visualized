@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "training_executed": false,
+  "ranks": 32,
+  "samples": 64,
+  "events": 163,
+  "checks": [
+    "rank/sample coverage",
+    "dependency order",
+    "complete gradient contributions",
+    "update after sync",
+    "step boundary"
+  ],
+  "negative_checks": [
+    {
+      "case": "missing_rank_gradient",
+      "rejected": true
+    },
+    {
+      "case": "update_before_sync",
+      "rejected": true
+    }
+  ],
+  "not_checked": [
+    "full tensor shapes",
+    "layer-level differentiation",
+    "runtime equivalence",
+    "rendered frames",
+    "audio"
+  ]
+}

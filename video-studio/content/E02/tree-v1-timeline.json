@@ -1,0 +1,507 @@
+{
+  "fps": 30,
+  "frames": 2020,
+  "scenes": [
+    {
+      "id": "intro",
+      "narration": "这段视频，我们用八张卡，看看树形全归约怎样汇总数据，再把结果交给每张卡。每张卡还是一个数，从一到八。",
+      "captions": [
+        {
+          "text": "这段视频，",
+          "startMs": 292.375,
+          "endMs": 1044.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们用八张卡，",
+          "startMs": 1192.7910000000002,
+          "endMs": 2093.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "看看树形全归约怎样汇总数据，",
+          "startMs": 2368.625,
+          "endMs": 4699.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再把结果交给每张卡。",
+          "startMs": 4942.791,
+          "endMs": 6351.708,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡还是一个数，",
+          "startMs": 6820.75,
+          "endMs": 8155.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "从一到八。",
+          "startMs": 8388.541000000001,
+          "endMs": 9077.083,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 309
+    },
+    {
+      "id": "leaf",
+      "narration": "先看最下面。七号卡把八发给三号卡。三号卡收到以后，加上自己的四，得到十二。",
+      "captions": [
+        {
+          "text": "先看最下面。",
+          "startMs": 292.375,
+          "endMs": 1192.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "七号卡把八发给三号卡。",
+          "startMs": 1661.875,
+          "endMs": 3420.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三号卡收到以后，",
+          "startMs": 3897.041,
+          "endMs": 5094.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "加上自己的四，",
+          "startMs": 5358.916,
+          "endMs": 6248.749,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到十二。",
+          "startMs": 6418.208,
+          "endMs": 7011.416,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 309,
+      "frames": 247
+    },
+    {
+      "id": "branches",
+      "narration": "接下来，两边可以同时汇总。左边，一号卡把自己的二、收到的十二和五相加，得到十九。右边，二号卡把三、六、七相加，得到十六。",
+      "captions": [
+        {
+          "text": "接下来，",
+          "startMs": 292.375,
+          "endMs": 885.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两边可以同时汇总。",
+          "startMs": 1097.458,
+          "endMs": 2209.749,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "左边，",
+          "startMs": 2689.416,
+          "endMs": 3081.374,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号卡把自己的二、收到的十二和五相加，",
+          "startMs": 3399.166,
+          "endMs": 6121.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到十九。",
+          "startMs": 6291.083,
+          "endMs": 6905.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "右边，",
+          "startMs": 7392.791,
+          "endMs": 7869.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "二号卡把三、六、七相加，",
+          "startMs": 8187.291,
+          "endMs": 10348.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到十六。",
+          "startMs": 10539,
+          "endMs": 11121.583,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 556,
+      "frames": 371
+    },
+    {
+      "id": "root",
+      "narration": "两边再把十九和十六发给零号卡。零号卡收到后，再加上本地的一。一加十九加十六，得到三十六。现在，根节点拿到了总和。",
+      "captions": [
+        {
+          "text": "两边再把十九和十六发给零号卡。",
+          "startMs": 292.375,
+          "endMs": 2728.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号卡收到后，",
+          "startMs": 3197.875,
+          "endMs": 4257.2080000000005,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再加上本地的一。",
+          "startMs": 4405.5,
+          "endMs": 5454.249,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一加十九加十六，",
+          "startMs": 5941.541,
+          "endMs": 7138.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三十六。",
+          "startMs": 7339.833,
+          "endMs": 8134.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "现在，",
+          "startMs": 8621.625,
+          "endMs": 9119.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "根节点拿到了总和。",
+          "startMs": 9416.083,
+          "endMs": 10528.416,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 927,
+      "frames": 353
+    },
+    {
+      "id": "down",
+      "narration": "接着反过来，沿树往下传。零号卡把三十六发给一号和二号卡，两边继续向下转发，最后传到七号卡。收到结果就保存，这一段不再做加法。",
+      "captions": [
+        {
+          "text": "接着反过来，",
+          "startMs": 292.375,
+          "endMs": 1065.6660000000002,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "沿树往下传。",
+          "startMs": 1330.5,
+          "endMs": 2262.708,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号卡把三十六发给一号和二号卡，",
+          "startMs": 2731.791,
+          "endMs": 5210.582,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两边继续向下转发，",
+          "startMs": 5496.625,
+          "endMs": 6810.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "最后传到七号卡。",
+          "startMs": 7032.625,
+          "endMs": 8155.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "收到结果就保存，",
+          "startMs": 8632.208,
+          "endMs": 9924.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这一段不再做加法。",
+          "startMs": 10189.416,
+          "endMs": 11259.333,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1280,
+      "frames": 374
+    },
+    {
+      "id": "end",
+      "narration": "这样，八张卡都得到三十六。树形方法先向上汇总，再向下分发，不同分支可以同时推进。这里演示的是一棵树，双树的分工后面再讲。",
+      "captions": [
+        {
+          "text": "这样，",
+          "startMs": 292.375,
+          "endMs": 705.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八张卡都得到三十六。",
+          "startMs": 991.541,
+          "endMs": 2421.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "树形方法先向上汇总，",
+          "startMs": 2901.291,
+          "endMs": 4765.708,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再向下分发，",
+          "startMs": 5009.333,
+          "endMs": 5867.374,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "不同分支可以同时推进。",
+          "startMs": 6132.208,
+          "endMs": 7678.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里演示的是一棵树，",
+          "startMs": 8166.083,
+          "endMs": 9426.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "双树的分工后面再讲。",
+          "startMs": 9680.916,
+          "endMs": 11015.666,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1654,
+      "frames": 366
+    }
+  ],
+  "events": [
+    {
+      "phase": "reduce",
+      "sources": [
+        7
+      ],
+      "to": 3,
+      "base": 4,
+      "values": [
+        8
+      ],
+      "result": 12,
+      "start": 359,
+      "arrive": 426,
+      "end": 521
+    },
+    {
+      "phase": "reduce",
+      "sources": [
+        3,
+        4
+      ],
+      "to": 1,
+      "base": 2,
+      "values": [
+        12,
+        5
+      ],
+      "result": 19,
+      "start": 568,
+      "arrive": 652,
+      "end": 764
+    },
+    {
+      "phase": "reduce",
+      "sources": [
+        5,
+        6
+      ],
+      "to": 2,
+      "base": 3,
+      "values": [
+        6,
+        7
+      ],
+      "result": 16,
+      "start": 568,
+      "arrive": 652,
+      "end": 892
+    },
+    {
+      "phase": "reduce",
+      "sources": [
+        1,
+        2
+      ],
+      "to": 0,
+      "base": 1,
+      "values": [
+        19,
+        16
+      ],
+      "result": 36,
+      "start": 939,
+      "arrive": 1020,
+      "end": 1167
+    },
+    {
+      "phase": "copy",
+      "sources": [
+        0
+      ],
+      "to": 1,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1362,
+      "arrive": 1445,
+      "end": 1445
+    },
+    {
+      "phase": "copy",
+      "sources": [
+        0
+      ],
+      "to": 2,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1362,
+      "arrive": 1445,
+      "end": 1445
+    },
+    {
+      "phase": "copy",
+      "sources": [
+        1
+      ],
+      "to": 3,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1445,
+      "arrive": 1491,
+      "end": 1491
+    },
+    {
+      "phase": "copy",
+      "sources": [
+        1
+      ],
+      "to": 4,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1445,
+      "arrive": 1491,
+      "end": 1491
+    },
+    {
+      "phase": "copy",
+      "sources": [
+        2
+      ],
+      "to": 5,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1445,
+      "arrive": 1491,
+      "end": 1491
+    },
+    {
+      "phase": "copy",
+      "sources": [
+        2
+      ],
+      "to": 6,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1445,
+      "arrive": 1491,
+      "end": 1491
+    },
+    {
+      "phase": "copy",
+      "sources": [
+        3
+      ],
+      "to": 7,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1491,
+      "arrive": 1539,
+      "end": 1539
+    }
+  ]
+}

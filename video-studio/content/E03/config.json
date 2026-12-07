@@ -1,0 +1,307 @@
+{
+  "scope": "animation_only",
+  "servers": 4,
+  "gpus_per_server": 8,
+  "dp": 32,
+  "tp": 1,
+  "pp": 1,
+  "cp": 1,
+  "global_batch": 64,
+  "microbatch": 2,
+  "accumulation": 1,
+  "valid_tokens_per_sequence": 16,
+  "model_layers": 16,
+  "optimizer": "abstract identical Update(theta, state, gradient)",
+  "distributed_optimizer": false,
+  "overlap_in_pilot": false,
+  "ranks": [
+    {
+      "rank": 0,
+      "server": 0,
+      "gpu": 0,
+      "samples": [
+        0,
+        1
+      ]
+    },
+    {
+      "rank": 1,
+      "server": 0,
+      "gpu": 1,
+      "samples": [
+        2,
+        3
+      ]
+    },
+    {
+      "rank": 2,
+      "server": 0,
+      "gpu": 2,
+      "samples": [
+        4,
+        5
+      ]
+    },
+    {
+      "rank": 3,
+      "server": 0,
+      "gpu": 3,
+      "samples": [
+        6,
+        7
+      ]
+    },
+    {
+      "rank": 4,
+      "server": 0,
+      "gpu": 4,
+      "samples": [
+        8,
+        9
+      ]
+    },
+    {
+      "rank": 5,
+      "server": 0,
+      "gpu": 5,
+      "samples": [
+        10,
+        11
+      ]
+    },
+    {
+      "rank": 6,
+      "server": 0,
+      "gpu": 6,
+      "samples": [
+        12,
+        13
+      ]
+    },
+    {
+      "rank": 7,
+      "server": 0,
+      "gpu": 7,
+      "samples": [
+        14,
+        15
+      ]
+    },
+    {
+      "rank": 8,
+      "server": 1,
+      "gpu": 0,
+      "samples": [
+        16,
+        17
+      ]
+    },
+    {
+      "rank": 9,
+      "server": 1,
+      "gpu": 1,
+      "samples": [
+        18,
+        19
+      ]
+    },
+    {
+      "rank": 10,
+      "server": 1,
+      "gpu": 2,
+      "samples": [
+        20,
+        21
+      ]
+    },
+    {
+      "rank": 11,
+      "server": 1,
+      "gpu": 3,
+      "samples": [
+        22,
+        23
+      ]
+    },
+    {
+      "rank": 12,
+      "server": 1,
+      "gpu": 4,
+      "samples": [
+        24,
+        25
+      ]
+    },
+    {
+      "rank": 13,
+      "server": 1,
+      "gpu": 5,
+      "samples": [
+        26,
+        27
+      ]
+    },
+    {
+      "rank": 14,
+      "server": 1,
+      "gpu": 6,
+      "samples": [
+        28,
+        29
+      ]
+    },
+    {
+      "rank": 15,
+      "server": 1,
+      "gpu": 7,
+      "samples": [
+        30,
+        31
+      ]
+    },
+    {
+      "rank": 16,
+      "server": 2,
+      "gpu": 0,
+      "samples": [
+        32,
+        33
+      ]
+    },
+    {
+      "rank": 17,
+      "server": 2,
+      "gpu": 1,
+      "samples": [
+        34,
+        35
+      ]
+    },
+    {
+      "rank": 18,
+      "server": 2,
+      "gpu": 2,
+      "samples": [
+        36,
+        37
+      ]
+    },
+    {
+      "rank": 19,
+      "server": 2,
+      "gpu": 3,
+      "samples": [
+        38,
+        39
+      ]
+    },
+    {
+      "rank": 20,
+      "server": 2,
+      "gpu": 4,
+      "samples": [
+        40,
+        41
+      ]
+    },
+    {
+      "rank": 21,
+      "server": 2,
+      "gpu": 5,
+      "samples": [
+        42,
+        43
+      ]
+    },
+    {
+      "rank": 22,
+      "server": 2,
+      "gpu": 6,
+      "samples": [
+        44,
+        45
+      ]
+    },
+    {
+      "rank": 23,
+      "server": 2,
+      "gpu": 7,
+      "samples": [
+        46,
+        47
+      ]
+    },
+    {
+      "rank": 24,
+      "server": 3,
+      "gpu": 0,
+      "samples": [
+        48,
+        49
+      ]
+    },
+    {
+      "rank": 25,
+      "server": 3,
+      "gpu": 1,
+      "samples": [
+        50,
+        51
+      ]
+    },
+    {
+      "rank": 26,
+      "server": 3,
+      "gpu": 2,
+      "samples": [
+        52,
+        53
+      ]
+    },
+    {
+      "rank": 27,
+      "server": 3,
+      "gpu": 3,
+      "samples": [
+        54,
+        55
+      ]
+    },
+    {
+      "rank": 28,
+      "server": 3,
+      "gpu": 4,
+      "samples": [
+        56,
+        57
+      ]
+    },
+    {
+      "rank": 29,
+      "server": 3,
+      "gpu": 5,
+      "samples": [
+        58,
+        59
+      ]
+    },
+    {
+      "rank": 30,
+      "server": 3,
+      "gpu": 6,
+      "samples": [
+        60,
+        61
+      ]
+    },
+    {
+      "rank": 31,
+      "server": 3,
+      "gpu": 7,
+      "samples": [
+        62,
+        63
+      ]
+    }
+  ]
+}

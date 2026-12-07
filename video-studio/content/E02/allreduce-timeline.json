@@ -1,0 +1,256 @@
+{
+  "fps": 30,
+  "frames": 1778,
+  "scenes": [
+    {
+      "id": "before",
+      "narration": "先看这八张卡。每张卡各有一个数，分别是一到八。我们希望把这些数加起来，而且每张卡都拿到结果。",
+      "captions": [
+        {
+          "text": "先看这八张卡。",
+          "startMs": 602.625,
+          "endMs": 2036.832,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡各有一个数，",
+          "startMs": 2631.583,
+          "endMs": 4105.249,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "分别是一到八。",
+          "startMs": 4407.875,
+          "endMs": 5618.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们希望把这些数加起来，",
+          "startMs": 6210.541,
+          "endMs": 7789.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "而且每张卡都拿到结果。",
+          "startMs": 8092.125,
+          "endMs": 10052.624,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 360
+    },
+    {
+      "id": "collect",
+      "narration": "现在做一次求和归约。八张卡的数都要参与，一个也不能少。这里展示的是数据之间的计算关系。",
+      "captions": [
+        {
+          "text": "现在做一次求和归约。",
+          "startMs": 602.625,
+          "endMs": 2339.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八张卡的数都要参与，",
+          "startMs": 2947.375,
+          "endMs": 4684.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一个也不能少。",
+          "startMs": 5039.458,
+          "endMs": 6039.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里展示的是数据之间的计算关系。",
+          "startMs": 6631.583,
+          "endMs": 9460.541,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 360,
+      "frames": 342
+    },
+    {
+      "id": "sum",
+      "narration": "一加二，加三，加四，加五，加六，加七，再加八，结果是三十六。",
+      "captions": [
+        {
+          "text": "一加二，",
+          "startMs": 602.625,
+          "endMs": 1339.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "加三，",
+          "startMs": 1589.458,
+          "endMs": 2194.749,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "加四，",
+          "startMs": 2484.208,
+          "endMs": 3089.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "加五，",
+          "startMs": 3444.75,
+          "endMs": 4036.832,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "加六，",
+          "startMs": 4339.4580000000005,
+          "endMs": 4892.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "加七，",
+          "startMs": 5115.791,
+          "endMs": 5734.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再加八，",
+          "startMs": 6063.166,
+          "endMs": 6694.749,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "结果是三十六。",
+          "startMs": 7036.833,
+          "endMs": 8115.791,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 702,
+      "frames": 302
+    },
+    {
+      "id": "deliver",
+      "narration": "接下来，每张卡都拿到这个求和结果。注意，不只是零号卡，其他七张卡也都有一份。",
+      "captions": [
+        {
+          "text": "接下来，",
+          "startMs": 602.625,
+          "endMs": 1352.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡都拿到这个求和结果。",
+          "startMs": 1747.375,
+          "endMs": 3944.707,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "注意，",
+          "startMs": 4552.625,
+          "endMs": 5026.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "不只是零号卡，",
+          "startMs": 5434.208,
+          "endMs": 6592.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "其他七张卡也都有一份。",
+          "startMs": 6881.583,
+          "endMs": 8789.457,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1004,
+      "frames": 322
+    },
+    {
+      "id": "after",
+      "narration": "对照一下，通信前，每张卡的输入不同。通信后，每张卡收到的结果都是三十六。这就是求和形式的，全归约，也叫 All Reduce。",
+      "captions": [
+        {
+          "text": "对照一下，",
+          "startMs": 602.625,
+          "endMs": 1431.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "通信前，",
+          "startMs": 1813.166,
+          "endMs": 2563.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡的输入不同。",
+          "startMs": 2747.375,
+          "endMs": 4286.832,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "通信后，",
+          "startMs": 4894.75,
+          "endMs": 5578.957,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡收到的结果都是三十六。",
+          "startMs": 5947.375,
+          "endMs": 8394.75,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这就是求和形式的，",
+          "startMs": 9000,
+          "endMs": 10565.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "全归约，",
+          "startMs": 10736.833,
+          "endMs": 11513.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也叫 All Reduce。",
+          "startMs": 11723.666,
+          "endMs": 13118.416,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1326,
+      "frames": 452
+    }
+  ]
+}

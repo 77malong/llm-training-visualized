@@ -1,0 +1,668 @@
+{
+  "fps": 30,
+  "frames": 2670,
+  "scenes": [
+    {
+      "id": "intro",
+      "narration": "这段视频讲环形全归约。还是八张卡，每卡两个数。先排成两排，再按通信顺序组成逻辑环。",
+      "captions": [
+        {
+          "text": "这段视频讲环形全归约。",
+          "startMs": 292.375,
+          "endMs": 2114.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "还是八张卡，",
+          "startMs": 2594.083,
+          "endMs": 3430.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每卡两个数。",
+          "startMs": 3695.75,
+          "endMs": 4437.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "先排成两排，",
+          "startMs": 4914,
+          "endMs": 5877.958,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再按通信顺序组成逻辑环。",
+          "startMs": 6047.458,
+          "endMs": 8113.124,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 280
+    },
+    {
+      "id": "why",
+      "narration": "这次数据很少，把两个数放在同一个数据块里，一起沿环传。实际的大数组可以拆成更多块，让不同的卡同时推进。我们先把这一组的传递看清楚。",
+      "captions": [
+        {
+          "text": "这次数据很少，",
+          "startMs": 292.375,
+          "endMs": 1203.374,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把两个数放在同一个数据块里，",
+          "startMs": 1521.166,
+          "endMs": 3470.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一起沿环传。",
+          "startMs": 3724.583,
+          "endMs": 4614.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "实际的大数组可以拆成更多块，",
+          "startMs": 5083.458,
+          "endMs": 7233.875,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "让不同的卡同时推进。",
+          "startMs": 7509.333,
+          "endMs": 9002.958,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们先把这一组的传递看清楚。",
+          "startMs": 9490.25,
+          "endMs": 11280.499,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 280,
+      "frames": 375
+    },
+    {
+      "id": "first",
+      "narration": "从一号卡开始，把二、二十传给二号卡。二号卡按对应位置相加：二加三，得到五；二十加三十，得到五十。算完，这一组再往后传。",
+      "captions": [
+        {
+          "text": "从一号卡开始，",
+          "startMs": 292.375,
+          "endMs": 1457.624,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把二、二十传给二号卡。",
+          "startMs": 1701.291,
+          "endMs": 3470.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "二号卡按对应位置相加：",
+          "startMs": 3939.416,
+          "endMs": 5697.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "二加三，",
+          "startMs": 6015.666,
+          "endMs": 6566.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到五；",
+          "startMs": 6789,
+          "endMs": 7202.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "二十加三十，",
+          "startMs": 7488.125,
+          "endMs": 8494.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到五十。",
+          "startMs": 8653.375,
+          "endMs": 9299.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "算完，",
+          "startMs": 9786.875,
+          "endMs": 10305.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这一组再往后传。",
+          "startMs": 10549.583,
+          "endMs": 11598.291,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 655,
+      "frames": 384
+    },
+    {
+      "id": "middle",
+      "narration": "接下来，每张卡接到部分和，都加上自己对应位置的数，再交给下一张卡。中间几次加快看。",
+      "captions": [
+        {
+          "text": "接下来，",
+          "startMs": 292.375,
+          "endMs": 822.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡接到部分和，",
+          "startMs": 1139.833,
+          "endMs": 2516.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "都加上自己对应位置的数，",
+          "startMs": 2707.625,
+          "endMs": 4116.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再交给下一张卡。",
+          "startMs": 4275.416,
+          "endMs": 5218.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "中间几次加快看。",
+          "startMs": 5687.291,
+          "endMs": 6884.333,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1039,
+      "frames": 243
+    },
+    {
+      "id": "last",
+      "narration": "第七次传递，数组到达零号卡。一加三十五，等于三十六；十加三百五十，等于三百六十。两个位置的总和都算出来了。",
+      "captions": [
+        {
+          "text": "第七次传递，",
+          "startMs": 292.375,
+          "endMs": 1055.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "数组到达零号卡。",
+          "startMs": 1351.708,
+          "endMs": 2760.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一加三十五，",
+          "startMs": 3240.25,
+          "endMs": 4108.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "等于三十六；",
+          "startMs": 4257.2080000000005,
+          "endMs": 5009.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "十加三百五十，",
+          "startMs": 5348.291,
+          "endMs": 6449.999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "等于三百六十。",
+          "startMs": 6619.5,
+          "endMs": 7594.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两个位置的总和都算出来了。",
+          "startMs": 8081.375,
+          "endMs": 9945.749,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1282,
+      "frames": 335
+    },
+    {
+      "id": "collect",
+      "narration": "从零号卡继续沿环分发。每张卡收到三十六、三百六十，就写回自己的两个位置，再传给下一张。这里不再相加，七次传递后，八张卡都有完整数组。",
+      "captions": [
+        {
+          "text": "从零号卡继续沿环分发。",
+          "startMs": 292.375,
+          "endMs": 2262.707,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡收到三十六、三百六十，",
+          "startMs": 2731.791,
+          "endMs": 5210.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就写回自己的两个位置，",
+          "startMs": 5411.875,
+          "endMs": 6831.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再传给下一张。",
+          "startMs": 6979.666,
+          "endMs": 7933.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里不再相加，",
+          "startMs": 8409.75,
+          "endMs": 9331.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "七次传递后，",
+          "startMs": 9617.375,
+          "endMs": 10411.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八张卡都有完整数组。",
+          "startMs": 10581.375,
+          "endMs": 12064.416,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1617,
+      "frames": 399
+    },
+    {
+      "id": "end",
+      "narration": "这段也是十四次加法，十四次有效发送，每次两个数，共传二十八个数。这个小例子用来看懂路径，不用它判断大数组的带宽效率。",
+      "captions": [
+        {
+          "text": "这段也是十四次加法，",
+          "startMs": 292.375,
+          "endMs": 1934.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "十四次有效发送，",
+          "startMs": 2241.541,
+          "endMs": 3396.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每次两个数，",
+          "startMs": 3629.25,
+          "endMs": 4434.332,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "共传二十八个数。",
+          "startMs": 4614.416,
+          "endMs": 5737.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这个小例子用来看懂路径，",
+          "startMs": 6206.375,
+          "endMs": 8081.332,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "不用它判断大数组的带宽效率。",
+          "startMs": 8420.333,
+          "endMs": 10189.416,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 2016,
+      "frames": 343
+    },
+    {
+      "id": "refs",
+      "narration": "原理参考这里列出的期刊论文，传递次序对照这里的固定代码。环表示逻辑顺序，实际连接还要根据硬件拓扑安排。",
+      "captions": [
+        {
+          "text": "原理参考这里列出的期刊论文，",
+          "startMs": 292.375,
+          "endMs": 2389.832,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "传递次序对照这里的固定代码。",
+          "startMs": 2622.875,
+          "endMs": 4762.708,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "环表示逻辑顺序，",
+          "startMs": 5242.375,
+          "endMs": 6471.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "实际连接还要根据硬件拓扑安排。",
+          "startMs": 6736,
+          "endMs": 9130.083,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 2359,
+      "frames": 311
+    }
+  ],
+  "events": [
+    {
+      "phase": "reduce",
+      "round": 0,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        1
+      ],
+      "to": 2,
+      "base": 3,
+      "values": [
+        2
+      ],
+      "result": 5,
+      "start": 685,
+      "arrive": 824,
+      "end": 953
+    },
+    {
+      "phase": "reduce",
+      "round": 1,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        2
+      ],
+      "to": 3,
+      "base": 4,
+      "values": [
+        5
+      ],
+      "result": 9,
+      "start": 1058,
+      "arrive": 1075,
+      "end": 1092
+    },
+    {
+      "phase": "reduce",
+      "round": 2,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        3
+      ],
+      "to": 4,
+      "base": 5,
+      "values": [
+        9
+      ],
+      "result": 14,
+      "start": 1098,
+      "arrive": 1115,
+      "end": 1132
+    },
+    {
+      "phase": "reduce",
+      "round": 3,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        4
+      ],
+      "to": 5,
+      "base": 6,
+      "values": [
+        14
+      ],
+      "result": 20,
+      "start": 1138,
+      "arrive": 1155,
+      "end": 1172
+    },
+    {
+      "phase": "reduce",
+      "round": 4,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        5
+      ],
+      "to": 6,
+      "base": 7,
+      "values": [
+        20
+      ],
+      "result": 27,
+      "start": 1177,
+      "arrive": 1194,
+      "end": 1211
+    },
+    {
+      "phase": "reduce",
+      "round": 5,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        6
+      ],
+      "to": 7,
+      "base": 8,
+      "values": [
+        27
+      ],
+      "result": 35,
+      "start": 1217,
+      "arrive": 1234,
+      "end": 1251
+    },
+    {
+      "phase": "reduce",
+      "round": 6,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        7
+      ],
+      "to": 0,
+      "base": 1,
+      "values": [
+        35
+      ],
+      "result": 36,
+      "start": 1308,
+      "arrive": 1429,
+      "end": 1542
+    },
+    {
+      "phase": "copy",
+      "round": 7,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        0
+      ],
+      "to": 1,
+      "base": 2,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1648,
+      "arrive": 1688,
+      "end": 1688
+    },
+    {
+      "phase": "copy",
+      "round": 8,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        1
+      ],
+      "to": 2,
+      "base": 5,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1695,
+      "arrive": 1735,
+      "end": 1735
+    },
+    {
+      "phase": "copy",
+      "round": 9,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        2
+      ],
+      "to": 3,
+      "base": 9,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1742,
+      "arrive": 1782,
+      "end": 1782
+    },
+    {
+      "phase": "copy",
+      "round": 10,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        3
+      ],
+      "to": 4,
+      "base": 14,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1789,
+      "arrive": 1828,
+      "end": 1828
+    },
+    {
+      "phase": "copy",
+      "round": 11,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        4
+      ],
+      "to": 5,
+      "base": 20,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1835,
+      "arrive": 1875,
+      "end": 1875
+    },
+    {
+      "phase": "copy",
+      "round": 12,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        5
+      ],
+      "to": 6,
+      "base": 27,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1882,
+      "arrive": 1922,
+      "end": 1922
+    },
+    {
+      "phase": "copy",
+      "round": 13,
+      "col": 0,
+      "width": 2,
+      "sources": [
+        6
+      ],
+      "to": 7,
+      "base": 35,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 1929,
+      "arrive": 1969,
+      "end": 1969
+    }
+  ],
+  "parents": []
+}

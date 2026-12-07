@@ -1,0 +1,436 @@
+{
+  "fps": 60,
+  "frames": 7668,
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "四机八卡",
+      "narration": "四台服务器，每台八张卡。数据并行，要让这三十二张卡一起完成一次模型更新。我们沿着数据，走完前向、反向和更新。",
+      "captions": [
+        {
+          "text": "四台服务器，",
+          "startMs": 602.625,
+          "endMs": 1707.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每台八张卡。",
+          "startMs": 1997.375,
+          "endMs": 3313.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "数据并行，",
+          "startMs": 3907.875,
+          "endMs": 4934.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "要让这三十二张卡一起完成一次模型更新。",
+          "startMs": 5315.791,
+          "endMs": 8486.832999999999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们沿着数据，",
+          "startMs": 9092.125,
+          "endMs": 10157.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "走完前向、反向和更新。",
+          "startMs": 10368.416,
+          "endMs": 12578.916,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 865,
+      "audioSeconds": 13.008
+    },
+    {
+      "id": "S02",
+      "title": "相同模型，不同数据",
+      "narration": "每张卡都有一份完整模型，起始参数和优化器状态相同。这一步共有六十四条序列，每卡分到不同的两条。切开的是数据，模型没有被切开。",
+      "captions": [
+        {
+          "text": "每张卡都有一份完整模型，",
+          "startMs": 602.625,
+          "endMs": 2760.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "起始参数和优化器状态相同。",
+          "startMs": 3168.416,
+          "endMs": 5668.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这一步共有六十四条序列，",
+          "startMs": 6276.333,
+          "endMs": 8565.791000000001,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每卡分到不同的两条。",
+          "startMs": 8921.041,
+          "endMs": 10671.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "切开的是数据，",
+          "startMs": 11250,
+          "endMs": 12407.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "模型没有被切开。",
+          "startMs": 12684.208,
+          "endMs": 13960.541,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 865,
+      "frames": 947,
+      "audioSeconds": 14.376
+    },
+    {
+      "id": "S03",
+      "title": "前向",
+      "narration": "放大零号卡。先清空梯度缓冲，再让输入依次经过模型各层，得到对下一个词的预测。前向中保存的激活，稍后还要用于反向计算。",
+      "captions": [
+        {
+          "text": "放大零号卡。",
+          "startMs": 602.625,
+          "endMs": 1800,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "先清空梯度缓冲，",
+          "startMs": 2394.75,
+          "endMs": 3934.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再让输入依次经过模型各层，",
+          "startMs": 4250,
+          "endMs": 6236.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到对下一个词的预测。",
+          "startMs": 6460.541,
+          "endMs": 7842.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "前向中保存的激活，",
+          "startMs": 8447.375,
+          "endMs": 10092.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "稍后还要用于反向计算。",
+          "startMs": 10394.75,
+          "endMs": 12315.791,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1812,
+      "frames": 849,
+      "audioSeconds": 12.744
+    },
+    {
+      "id": "S04",
+      "title": "Loss",
+      "narration": "把预测和正确目标比较，得到损失。这次每卡的有效预测位置一样多，所以可以先在卡内求平均。损失衡量预测误差，此时参数还没更新。",
+      "captions": [
+        {
+          "text": "把预测和正确目标比较，",
+          "startMs": 602.625,
+          "endMs": 2471.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到损失。",
+          "startMs": 2800,
+          "endMs": 3549.999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这次每卡的有效预测位置一样多，",
+          "startMs": 4157.875,
+          "endMs": 6368.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "所以可以先在卡内求平均。",
+          "startMs": 6710.541,
+          "endMs": 8789.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "损失衡量预测误差，",
+          "startMs": 9394.75,
+          "endMs": 11144.708,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "此时参数还没更新。",
+          "startMs": 11460.541,
+          "endMs": 12947.374,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 2661,
+      "frames": 887,
+      "audioSeconds": 13.368
+    },
+    {
+      "id": "S05",
+      "title": "反向",
+      "narration": "从损失开始，沿计算依赖反向求导。每层一边算参数的梯度，一边把激活的梯度继续传回前层。其他卡也做同样的计算，但数据不同，得到的局部梯度通常不同。",
+      "captions": [
+        {
+          "text": "从损失开始，",
+          "startMs": 602.625,
+          "endMs": 1826.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "沿计算依赖反向求导。",
+          "startMs": 2115.791,
+          "endMs": 4102.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每层一边算参数的梯度，",
+          "startMs": 4710.541,
+          "endMs": 6592.082,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一边把激活的梯度继续传回前层。",
+          "startMs": 6986.833,
+          "endMs": 9763.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "其他卡也做同样的计算，",
+          "startMs": 10342.125,
+          "endMs": 12249.999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "但数据不同，",
+          "startMs": 12618.416,
+          "endMs": 13684.207,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到的局部梯度通常不同。",
+          "startMs": 14026.333,
+          "endMs": 16368.416,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 3548,
+      "frames": 1092,
+      "audioSeconds": 16.8
+    },
+    {
+      "id": "S06",
+      "title": "梯度同步",
+      "narration": "现在让三十二张卡做梯度同步：对应位置求和，再按约定求平均。每张卡都拿到同一份汇总梯度。这里交换的是梯度，不是把六十四条原始文本重新传一遍。",
+      "captions": [
+        {
+          "text": "现在让三十二张卡做梯度同步：",
+          "startMs": 602.625,
+          "endMs": 3010.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "对应位置求和，",
+          "startMs": 3405.25,
+          "endMs": 4536.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再按约定求平均。",
+          "startMs": 4707.875,
+          "endMs": 5997.374,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡都拿到同一份汇总梯度。",
+          "startMs": 6605.25,
+          "endMs": 8986.875,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里交换的是梯度，",
+          "startMs": 9592.125,
+          "endMs": 10868.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "不是把六十四条原始文本重新传一遍。",
+          "startMs": 11157.875,
+          "endMs": 14065.791,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 4640,
+      "frames": 953,
+      "audioSeconds": 14.472
+    },
+    {
+      "id": "S07",
+      "title": "更新",
+      "narration": "拿到完整梯度后，每张卡用相同的更新规则和优化器状态，更新自己的参数。于是，所有副本一起从旧版本进入新版本；优化器状态也随之更新。",
+      "captions": [
+        {
+          "text": "拿到完整梯度后，",
+          "startMs": 602.625,
+          "endMs": 1997.375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡用相同的更新规则和优化器状态，",
+          "startMs": 2418.416,
+          "endMs": 6063.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "更新自己的参数。",
+          "startMs": 6313.166,
+          "endMs": 7510.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "于是，",
+          "startMs": 8118.416,
+          "endMs": 8657.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "所有副本一起从旧版本进入新版本；",
+          "startMs": 8986.833,
+          "endMs": 12223.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "优化器状态也随之更新。",
+          "startMs": 12578.958,
+          "endMs": 14842.082,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 5593,
+      "frames": 1000,
+      "audioSeconds": 15.264
+    },
+    {
+      "id": "S08",
+      "title": "完整 step",
+      "narration": "这才完成了一个训练步骤：不同数据各自前向和反向，梯度同步后再更新。下一步换一批数据，再清空梯度缓冲。真实系统还能把部分通信和反向重叠，我们稍后展开。",
+      "captions": [
+        {
+          "text": "这才完成了一个训练步骤：",
+          "startMs": 602.625,
+          "endMs": 2339.4570000000003,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "不同数据各自前向和反向，",
+          "startMs": 2721.041,
+          "endMs": 4944.708,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "梯度同步后再更新。",
+          "startMs": 5207.875,
+          "endMs": 6707.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "下一步换一批数据，",
+          "startMs": 7302.625,
+          "endMs": 8815.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再清空梯度缓冲。",
+          "startMs": 9052.625,
+          "endMs": 10565.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "真实系统还能把部分通信和反向重叠，",
+          "startMs": 11171.041,
+          "endMs": 14552.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们稍后展开。",
+          "startMs": 14907.875,
+          "endMs": 16078.958,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 6593,
+      "frames": 1075,
+      "audioSeconds": 16.512
+    }
+  ]
+}

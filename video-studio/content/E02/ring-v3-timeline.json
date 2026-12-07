@@ -1,0 +1,470 @@
+{
+  "fps": 30,
+  "frames": 2029,
+  "scenes": [
+    {
+      "id": "intro",
+      "narration": "这段视频讲环形全归约。八张卡，每张卡一个数。它把参与通信的显卡，按通信顺序组织成一个逻辑环。数据就沿环传递，完成求和和结果分发。",
+      "captions": [
+        {
+          "text": "这段视频讲环形全归约。",
+          "startMs": 292.375,
+          "endMs": 2114.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八张卡，",
+          "startMs": 2594.083,
+          "endMs": 3219.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡一个数。",
+          "startMs": 3494.5,
+          "endMs": 4405.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "它把参与通信的显卡，",
+          "startMs": 4882.208,
+          "endMs": 6216.958,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "按通信顺序组织成一个逻辑环。",
+          "startMs": 6492.375,
+          "endMs": 8685.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "数据就沿环传递，",
+          "startMs": 9161.875,
+          "endMs": 10433.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "完成求和和结果分发。",
+          "startMs": 10708.458,
+          "endMs": 12233.916,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 404
+    },
+    {
+      "id": "first",
+      "narration": "零号卡把一发给一号卡。一号卡收到以后，在卡内算一加二，得到三。",
+      "captions": [
+        {
+          "text": "零号卡把一发给一号卡。",
+          "startMs": 292.375,
+          "endMs": 1870.75,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号卡收到以后，",
+          "startMs": 2339.833,
+          "endMs": 3399.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "在卡内算一加二，",
+          "startMs": 3632.208,
+          "endMs": 4776.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三。",
+          "startMs": 4956.375,
+          "endMs": 5443.666,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 404,
+      "frames": 200
+    },
+    {
+      "id": "second",
+      "narration": "接下来，同样的方法继续往前传。",
+      "captions": [
+        {
+          "text": "接下来，",
+          "startMs": 292.375,
+          "endMs": 832.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "同样的方法继续往前传。",
+          "startMs": 1097.458,
+          "endMs": 2718.207,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 604,
+      "frames": 118
+    },
+    {
+      "id": "reduce",
+      "narration": "中间几张卡依次接收、累加，部分和传到了六号卡。最后，六号卡把二十八发给七号卡。七号卡收到以后，加上自己的八，二十八加八，得到三十六。",
+      "captions": [
+        {
+          "text": "中间几张卡依次接收、累加，",
+          "startMs": 292.375,
+          "endMs": 2633.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "部分和传到了六号卡。",
+          "startMs": 2919.5,
+          "endMs": 4233.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "最后，",
+          "startMs": 4702.125,
+          "endMs": 5189.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "六号卡把二十八发给七号卡。",
+          "startMs": 5464.833,
+          "endMs": 7339.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "七号卡收到以后，",
+          "startMs": 7816.541,
+          "endMs": 8918.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "加上自己的八，",
+          "startMs": 9119.5,
+          "endMs": 9945.749,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "二十八加八，",
+          "startMs": 10168.208,
+          "endMs": 10877.957,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三十六。",
+          "startMs": 11058.041,
+          "endMs": 11778.375,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 722,
+      "frames": 390
+    },
+    {
+      "id": "turn",
+      "narration": "现在，只有七号卡拿到了完整结果。接下来，把三十六继续沿环传下去。",
+      "captions": [
+        {
+          "text": "现在，",
+          "startMs": 292.375,
+          "endMs": 758.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "只有七号卡拿到了完整结果。",
+          "startMs": 1065.6660000000002,
+          "endMs": 2728.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "接下来，",
+          "startMs": 3208.458,
+          "endMs": 3769.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把三十六继续沿环传下去。",
+          "startMs": 3971.166,
+          "endMs": 5877.958,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1112,
+      "frames": 213
+    },
+    {
+      "id": "broadcast",
+      "narration": "零号卡收到三十六，保存下来，再传给一号卡。一号卡也保存并转发。后面的卡依次接收。这一段只传结果，不再加上自己的原值。",
+      "captions": [
+        {
+          "text": "零号卡收到三十六，",
+          "startMs": 292.375,
+          "endMs": 1605.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "保存下来，",
+          "startMs": 1839,
+          "endMs": 2548.749,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再传给一号卡。",
+          "startMs": 2697.041,
+          "endMs": 3661,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号卡也保存并转发。",
+          "startMs": 4130.0830000000005,
+          "endMs": 5697.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "后面的卡依次接收。",
+          "startMs": 6174.583,
+          "endMs": 7329.249,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这一段只传结果，",
+          "startMs": 7816.541,
+          "endMs": 9013.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "不再加上自己的原值。",
+          "startMs": 9246.625,
+          "endMs": 10422.458,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1325,
+      "frames": 349
+    },
+    {
+      "id": "end",
+      "narration": "这样，八张卡都得到三十六。这是环形全归约中，一个数据块的归约和传播过程。实际处理大数组时，会分成多个块，同时沿环推进。",
+      "captions": [
+        {
+          "text": "这样，",
+          "startMs": 292.375,
+          "endMs": 705.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八张卡都得到三十六。",
+          "startMs": 991.541,
+          "endMs": 2421.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这是环形全归约中，",
+          "startMs": 2901.291,
+          "endMs": 4236.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一个数据块的归约和传播过程。",
+          "startMs": 4543.208,
+          "endMs": 6449.999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "实际处理大数组时，",
+          "startMs": 6937.291,
+          "endMs": 8377.957999999999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "会分成多个块，",
+          "startMs": 8558.041,
+          "endMs": 9458.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "同时沿环推进。",
+          "startMs": 9638.541,
+          "endMs": 10591.957,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1674,
+      "frames": 355
+    }
+  ],
+  "events": [
+    {
+      "phase": "reduce",
+      "from": 0,
+      "to": 1,
+      "start": 412,
+      "end": 568,
+      "input": 2,
+      "packet": 1,
+      "result": 3
+    },
+    {
+      "phase": "reduce",
+      "from": 1,
+      "to": 2,
+      "start": 610,
+      "end": 713,
+      "input": 3,
+      "packet": 3,
+      "result": 6
+    },
+    {
+      "phase": "reduce",
+      "from": 2,
+      "to": 3,
+      "start": 728,
+      "end": 762,
+      "input": 4,
+      "packet": 6,
+      "result": 10
+    },
+    {
+      "phase": "reduce",
+      "from": 3,
+      "to": 4,
+      "start": 762,
+      "end": 796,
+      "input": 5,
+      "packet": 10,
+      "result": 15
+    },
+    {
+      "phase": "reduce",
+      "from": 4,
+      "to": 5,
+      "start": 796,
+      "end": 829,
+      "input": 6,
+      "packet": 15,
+      "result": 21
+    },
+    {
+      "phase": "reduce",
+      "from": 5,
+      "to": 6,
+      "start": 829,
+      "end": 863,
+      "input": 7,
+      "packet": 21,
+      "result": 28
+    },
+    {
+      "phase": "reduce",
+      "from": 6,
+      "to": 7,
+      "start": 863,
+      "end": 1100,
+      "input": 8,
+      "packet": 28,
+      "result": 36
+    },
+    {
+      "phase": "copy",
+      "from": 7,
+      "to": 0,
+      "start": 1331,
+      "end": 1449,
+      "packet": 36,
+      "result": 36
+    },
+    {
+      "phase": "copy",
+      "from": 0,
+      "to": 1,
+      "start": 1449,
+      "end": 1510,
+      "packet": 36,
+      "result": 36
+    },
+    {
+      "phase": "copy",
+      "from": 1,
+      "to": 2,
+      "start": 1510,
+      "end": 1539,
+      "packet": 36,
+      "result": 36
+    },
+    {
+      "phase": "copy",
+      "from": 2,
+      "to": 3,
+      "start": 1539,
+      "end": 1569,
+      "packet": 36,
+      "result": 36
+    },
+    {
+      "phase": "copy",
+      "from": 3,
+      "to": 4,
+      "start": 1569,
+      "end": 1598,
+      "packet": 36,
+      "result": 36
+    },
+    {
+      "phase": "copy",
+      "from": 4,
+      "to": 5,
+      "start": 1598,
+      "end": 1627,
+      "packet": 36,
+      "result": 36
+    },
+    {
+      "phase": "copy",
+      "from": 5,
+      "to": 6,
+      "start": 1627,
+      "end": 1656,
+      "packet": 36,
+      "result": 36
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "scenes": 8,
+  "captions": 50,
+  "duration_seconds": 127.8,
+  "checks": [
+    "narration coverage",
+    "no timestamp overlap",
+    "scene boundary coverage"
+  ],
+  "listening_review": "not_performed"
+}

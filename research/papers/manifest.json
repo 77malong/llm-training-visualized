@@ -1,0 +1,104 @@
+{
+  "papers": [
+    {
+      "id": "P01",
+      "venue": "NeurIPS 2017",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "pages": 11,
+      "sha256": "d87d482d5ae7960e2e43d7dd6d21377e60e73e8fce1bf2a01aff7aca8a08c537",
+      "pdf": "papers\\source\\P01.pdf",
+      "extracted": "papers\\extracted\\P01.txt",
+      "retrieved_date": "2026-10-26",
+      "status": "acquired_not_yet_reviewed"
+    },
+    {
+      "id": "P02",
+      "venue": "PVLDB 2020",
+      "url": "https://www.vldb.org/pvldb/vol13/p3005-li.pdf",
+      "pages": 14,
+      "sha256": "008b1b41c5b9704f18d55b7ecaa55bc64aff493749f387d7e216bbdbe635c87d",
+      "pdf": "papers\\source\\P02.pdf",
+      "extracted": "papers\\extracted\\P02.txt",
+      "retrieved_date": "2026-10-26",
+      "status": "acquired_not_yet_reviewed"
+    },
+    {
+      "id": "P03",
+      "venue": "SC 2020 author manuscript",
+      "url": "https://arxiv.org/pdf/1910.02054",
+      "pages": 24,
+      "sha256": "c531734c7d9ee647fda9b4f0e1a6abd6d58ad34e862bc945451b09032be3167e",
+      "pdf": "papers\\source\\P03.pdf",
+      "extracted": "papers\\extracted\\P03.txt",
+      "retrieved_date": "2026-10-26",
+      "status": "acquired_not_yet_reviewed"
+    },
+    {
+      "id": "P04",
+      "venue": "PVLDB 2023",
+      "url": "https://www.vldb.org/pvldb/vol16/p3848-huang.pdf",
+      "pages": 13,
+      "sha256": "c279cf4354827b949b4992ac8572592ca79bd261771c7a5bcd7e0b5ad47a805a",
+      "pdf": "papers\\source\\P04.pdf",
+      "extracted": "papers\\extracted\\P04.txt",
+      "retrieved_date": "2026-10-26",
+      "status": "acquired_not_yet_reviewed"
+    },
+    {
+      "id": "P05",
+      "venue": "SC 2021 author copy",
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2021/07/megatron_ptd.pdf",
+      "pages": 13,
+      "sha256": "21df5d2abdabf31de982dc8fab7e0ad51acc48dadfcb206dd54ea6ad9477827a",
+      "pdf": "papers\\source\\P05.pdf",
+      "extracted": "papers\\extracted\\P05.txt",
+      "retrieved_date": "2026-10-26",
+      "status": "acquired_not_yet_reviewed"
+    },
+    {
+      "id": "P06",
+      "venue": "NeurIPS 2019",
+      "url": "https://proceedings.neurips.cc/paper/2019/file/093f65e080a295f8076b1c5722a46aa2-Paper.pdf",
+      "pages": 10,
+      "sha256": "0fe89870d44301c760883413f2f30006891dbff5c3656bfc194ba66d7e36c52c",
+      "pdf": "papers\\source\\P06.pdf",
+      "extracted": "papers\\extracted\\P06.txt",
+      "retrieved_date": "2026-10-26",
+      "status": "acquired_not_yet_reviewed"
+    },
+    {
+      "id": "P07",
+      "venue": "MLSys 2023",
+      "url": "https://proceedings.mlsys.org/paper_files/paper/2023/file/80083951326cf5b35e5100260d64ed81-Paper-mlsys2023.pdf",
+      "pages": 13,
+      "sha256": "fecc5645752fb6c4ce20becae591f1b58e6f47b91d58897368badc6106162358",
+      "pdf": "papers\\source\\P07.pdf",
+      "extracted": "papers\\extracted\\P07.txt",
+      "retrieved_date": "2026-10-26",
+      "status": "acquired_not_yet_reviewed"
+    },
+    {
+      "id": "P08",
+      "venue": "ICLR 2024",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1119587863e78451f080da2a768c4935-Paper-Conference.pdf",
+      "pages": 17,
+      "sha256": "1ea24b529928b2554af4ee0418df11772a37ccfcff57e11c29652d535def7d14",
+      "pdf": "papers\\source\\P08.pdf",
+      "extracted": "papers\\extracted\\P08.txt",
+      "retrieved_date": "2026-10-26",
+      "status": "acquired_not_yet_reviewed"
+    },
+    {
+      "id": "P09",
+      "venue": "JMLR 2022",
+      "url": "https://jmlr.org/papers/volume23/21-0998/21-0998.pdf",
+      "pages": 39,
+      "sha256": "8831edca732dd939854957b4b1a493fa553e7b43dd431a5d4fee15493bba6e3e",
+      "pdf": "papers\\source\\P09.pdf",
+      "extracted": "papers\\extracted\\P09.txt",
+      "retrieved_date": "2026-10-26",
+      "status": "acquired_not_yet_reviewed"
+    }
+  ],
+  "failures": []
+}

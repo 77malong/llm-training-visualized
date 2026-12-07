@@ -1,0 +1,184 @@
+{
+  "frames": 1139,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "packets",
+      "narration": "现在，三个例子都是八张卡，每卡两个数。单树和这个单块环形，每次把两个数一起传，共十四次。双树把两格分开传，共二十八次，每次一个数。",
+      "captions": [
+        {
+          "text": "现在，",
+          "startMs": 292.375,
+          "endMs": 779.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三个例子都是八张卡，",
+          "startMs": 1086.875,
+          "endMs": 2538.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每卡两个数。",
+          "startMs": 2781.791,
+          "endMs": 3544.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "单树和这个单块环形，",
+          "startMs": 4013.541,
+          "endMs": 5422.457,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每次把两个数一起传，",
+          "startMs": 5708.458,
+          "endMs": 6979.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "共十四次。",
+          "startMs": 7202.125,
+          "endMs": 7975.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "双树把两格分开传，",
+          "startMs": 8452.125,
+          "endMs": 10030.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "共二十八次，",
+          "startMs": 10316.541,
+          "endMs": 11026.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每次一个数。",
+          "startMs": 11238.125,
+          "endMs": 11916.125,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 394
+    },
+    {
+      "id": "totals",
+      "narration": "所以，三种方式都传了二十八个数。两个位置各做七次加法，一共十四次。发送次数不同，不代表传输量不同。",
+      "captions": [
+        {
+          "text": "所以，",
+          "startMs": 292.375,
+          "endMs": 779.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三种方式都传了二十八个数。",
+          "startMs": 1086.875,
+          "endMs": 3035.999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两个位置各做七次加法，",
+          "startMs": 3505.083,
+          "endMs": 5316.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一共十四次。",
+          "startMs": 5496.625,
+          "endMs": 6397.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "发送次数不同，",
+          "startMs": 6873.708,
+          "endMs": 8038.958,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "不代表传输量不同。",
+          "startMs": 8314.416000000001,
+          "endMs": 9522.041,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 394,
+      "frames": 322
+    },
+    {
+      "id": "balance",
+      "narration": "还要看工作怎么分。树的不同分支可以同时推进，双树再把两格的转发任务分开。这个单块环形沿环走七次求和，再走七次分发。这里比较逻辑过程，不代表实际运行速度。",
+      "captions": [
+        {
+          "text": "还要看工作怎么分。",
+          "startMs": 292.375,
+          "endMs": 1341.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "树的不同分支可以同时推进，",
+          "startMs": 1810.166,
+          "endMs": 3727.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "双树再把两格的转发任务分开。",
+          "startMs": 4045.333,
+          "endMs": 5952.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这个单块环形沿环走七次求和，",
+          "startMs": 6439.416,
+          "endMs": 8558.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再走七次分发。",
+          "startMs": 8706.375,
+          "endMs": 9765.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里比较逻辑过程，",
+          "startMs": 10252.958,
+          "endMs": 11418.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "不代表实际运行速度。",
+          "startMs": 11608.916,
+          "endMs": 12880.083,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 716,
+      "frames": 423
+    }
+  ]
+}

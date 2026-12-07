@@ -1,0 +1,167 @@
+[
+  {
+    "version": "tree-v5",
+    "inputElementsPerRank": 2,
+    "final": [
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ]
+    ],
+    "scalarAdditions": 14,
+    "effectiveSends": 14,
+    "sentElements": 28,
+    "sentElementsPerRank": [
+      2,
+      2,
+      6,
+      2,
+      6,
+      2,
+      6,
+      2
+    ],
+    "contributions": "8 distinct ranks at each output position",
+    "captions": "passed",
+    "frames": 4266,
+    "trainingExecuted": false
+  },
+  {
+    "version": "ring-v6",
+    "inputElementsPerRank": 2,
+    "final": [
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ]
+    ],
+    "scalarAdditions": 14,
+    "effectiveSends": 14,
+    "sentElements": 28,
+    "sentElementsPerRank": [
+      2,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      2
+    ],
+    "contributions": "8 distinct ranks at each output position",
+    "captions": "passed",
+    "frames": 3809,
+    "trainingExecuted": false
+  },
+  {
+    "version": "double-tree-v4",
+    "inputElementsPerRank": 2,
+    "final": [
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ],
+      [
+        36,
+        360
+      ]
+    ],
+    "scalarAdditions": 14,
+    "effectiveSends": 28,
+    "sentElements": 28,
+    "sentElementsPerRank": [
+      2,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      2
+    ],
+    "contributions": "8 distinct ranks at each output position",
+    "captions": "passed",
+    "frames": 4345,
+    "trainingExecuted": false
+  }
+]

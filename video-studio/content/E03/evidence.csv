@@ -1,0 +1,6 @@
+﻿claim_id,claim,source,locator,code_url,scenes,status,caveat
+C01,完整副本处理不同数据，初始参数一致,P02,PDF p2 introduction; section 2.2,,"S01,S02",verified,优化器状态相同为本示例显式假设
+C02,等量有效 token 时局部均值梯度可等权平均,derivation,L=sum(L_r)/32; linearity of differentiation,,"S02,S04,S06",verified,不等 token 数需加权；不是实测
+C03,前向与反向之后完成梯度同步，再进行更新,P02+Megatron,P02 section 2.1; forward_backward_no_pipelining,https://github.com/NVIDIA/Megatron-LM/blob/55ac7082517c3878ae653c07c09c534b8aed49f6/megatron/core/pipeline_parallel/schedules.py#L650,"S03,S04,S05,S08",verified,样片分阶段播放，未展开分桶重叠
+C04,普通 DP 路径可用 All-Reduce，缩放与 SUM/AVG 配套,Megatron,start_grad_sync,https://github.com/NVIDIA/Megatron-LM/blob/55ac7082517c3878ae653c07c09c534b8aed49f6/megatron/core/distributed/param_and_grad_buffer.py#L388,S06,verified,use_distributed_optimizer=false；后置除法为数学示意
+C05,清梯度在 step 开始，前后向之后调用 optimizer.step,Megatron,train_step,https://github.com/NVIDIA/Megatron-LM/blob/55ac7082517c3878ae653c07c09c534b8aed49f6/megatron/training/training.py#L1603,"S07,S08",verified,假定更新成功；不展开溢出跳步

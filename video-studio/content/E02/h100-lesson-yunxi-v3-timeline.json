@@ -1,0 +1,1139 @@
+{
+  "fps": 30,
+  "frames": 8167,
+  "preview": false,
+  "voice": "Microsoft Yunxi",
+  "rate": "0 (memory and shared: -1)",
+  "timing": "Windows SpeakProgress starts; estimated character boundaries and ends",
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "认识 H100 的各个模块",
+      "narration": "训练大模型时，显卡既要保存数据，也要用这些数据做计算。我们以 H 一百为例，看看它有哪些部分，数据又是怎么被处理的。",
+      "from": 0,
+      "frames": 320,
+      "captions": [
+        {
+          "text": "训练大模型时，",
+          "startMs": 400,
+          "endMs": 1850,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "显卡既要保存数据，",
+          "startMs": 1850,
+          "endMs": 3425,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也要用这些数据做计算。",
+          "startMs": 3425,
+          "endMs": 5000,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们以 H100 为例，",
+          "startMs": 5000,
+          "endMs": 6737.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "看看它有哪些部分，",
+          "startMs": 6737.5,
+          "endMs": 8237.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "数据又是怎么被处理的。",
+          "startMs": 8237.5,
+          "endMs": 10030,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "hbm",
+      "title": "HBM 显存里放什么",
+      "narration": "这是 HBM 显存。这个版本有八十 GB，分成五组堆栈。训练时，HBM 显存通常用来存放模型参数，前向计算产生的激活，反向传播算出的梯度，输入数据，以及更新参数时使用的优化器状态。",
+      "from": 320,
+      "frames": 514,
+      "captions": [
+        {
+          "text": "这是 HBM 显存。",
+          "startMs": 325,
+          "endMs": 2075,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这个版本有八十 GB，",
+          "startMs": 2075,
+          "endMs": 4012.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "分成五组堆栈。",
+          "startMs": 4012.5,
+          "endMs": 5312.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "训练时，",
+          "startMs": 5312.5,
+          "endMs": 6375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "HBM 显存通常用来存放模型参数，",
+          "startMs": 6375,
+          "endMs": 9537.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "前向计算产生的激活，",
+          "startMs": 9537.5,
+          "endMs": 11350,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "反向传播算出的梯度，",
+          "startMs": 11350,
+          "endMs": 13187.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "输入数据，",
+          "startMs": 13187.5,
+          "endMs": 14012.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "以及更新参数时使用的优化器状态。",
+          "startMs": 14012.5,
+          "endMs": 16492.5,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "sm",
+      "title": "GPU 芯片与 SM",
+      "narration": "这是 GPU 芯片。芯片里有一百三十二个 SM 计算单元。这些 SM 可以同时处理不同任务，也经常需要读取相同的数据。",
+      "from": 834,
+      "frames": 309,
+      "captions": [
+        {
+          "text": "这是 GPU 芯片。",
+          "startMs": 325,
+          "endMs": 1925,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "芯片里有一百三十二个 SM 计算单元。",
+          "startMs": 1925,
+          "endMs": 5025,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这些 SM 可以同时处理不同任务，",
+          "startMs": 5025,
+          "endMs": 7837.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也经常需要读取相同的数据。",
+          "startMs": 7837.5,
+          "endMs": 9680,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "title": "从 SM 读到 HBM",
+      "narration": "每个 SM 里都有自己的 L 一数据缓存。芯片里还有 L 二缓存，多个 SM 都可以访问。旁边是显存控制器，负责安排 HBM 的读写。假设 SM 一要读一块参数，我们叫它数据 A。这次读取会先查 L 一，但这里没有数据 A。请求继续到 L 二。L 二也没找到。显存控制器接到请求，从 HBM 读取数据 A。数据返回时，这次在 L 二留一份副本，再交给 SM 一。接着，SM 二也来读数据 A。它自己的 L 一里没有。到了 L 二，就找到了刚才那份副本。数据从 L 二送给 SM 二，HBM 不用再读一遍。",
+      "from": 1143,
+      "frames": 1326,
+      "captions": [
+        {
+          "text": "每个 SM 里都有自己的 L1 数据缓存。",
+          "startMs": 323.3333,
+          "endMs": 3441.2916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "芯片里还有 L2 缓存，",
+          "startMs": 3441.2916,
+          "endMs": 5888.2083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "多个 SM 都可以访问。",
+          "startMs": 5888.2083,
+          "endMs": 7767.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "旁边是显存控制器，",
+          "startMs": 7767.125,
+          "endMs": 9492.3333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "负责安排 HBM 的读写。",
+          "startMs": 9492.3333,
+          "endMs": 11495.7083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "假设 SM 1 要读一块参数，",
+          "startMs": 11495.7083,
+          "endMs": 14050.6666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们叫它数据 A。",
+          "startMs": 14050.6666,
+          "endMs": 15481.3333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这次读取会先查 L1，",
+          "startMs": 15481.3333,
+          "endMs": 17629.5833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "但这里没有数据 A。",
+          "startMs": 17629.5833,
+          "endMs": 19174.8333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "请求继续到 L2。",
+          "startMs": 19174.8333,
+          "endMs": 21157.2083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "L2 也没找到。",
+          "startMs": 21157.2083,
+          "endMs": 22855.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "显存控制器接到请求，",
+          "startMs": 22855.5,
+          "endMs": 24818.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "从 HBM 读取数据 A。",
+          "startMs": 24818.625,
+          "endMs": 27291.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "数据返回时，",
+          "startMs": 27291.125,
+          "endMs": 28536.375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这次在 L2 留一份副本，",
+          "startMs": 28536.375,
+          "endMs": 30230.9583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再交给 SM 1。",
+          "startMs": 30230.9583,
+          "endMs": 31642.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "接着，",
+          "startMs": 31642.25,
+          "endMs": 32467.7083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "SM 2 也来读数据 A。",
+          "startMs": 32467.7083,
+          "endMs": 34857.2083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "它自己的 L1 里没有。",
+          "startMs": 34857.2083,
+          "endMs": 36345,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "到了 L2，",
+          "startMs": 36345,
+          "endMs": 37373.9166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就找到了刚才那份副本。",
+          "startMs": 37373.9166,
+          "endMs": 39215.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "数据从 L2 送给 SM 2，",
+          "startMs": 39215.125,
+          "endMs": 41776.375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "HBM 不用再读一遍。",
+          "startMs": 41776.375,
+          "endMs": 43575.25,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "title": "放大一个 SM",
+      "narration": "数据现在到了 SM。我们放大其中一个，看看它拿到数据后，有哪些单元可以用。一个 SM 有四个处理分区，每个分区都有自己的调度器、寄存器和计算单元。",
+      "from": 2469,
+      "frames": 398,
+      "captions": [
+        {
+          "text": "数据现在到了 SM。",
+          "startMs": 425,
+          "endMs": 1900,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们放大其中一个，",
+          "startMs": 1900,
+          "endMs": 3787.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "看看它拿到数据后，",
+          "startMs": 3787.5,
+          "endMs": 5250,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "有哪些单元可以用。",
+          "startMs": 5250,
+          "endMs": 6762.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一个 SM 有四个处理分区，",
+          "startMs": 6762.5,
+          "endMs": 8900,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每个分区都有自己的调度器、寄存器和计算单元。",
+          "startMs": 8900,
+          "endMs": 12617.5,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "tensor",
+      "title": "Tensor Core：矩阵计算",
+      "narration": "每个分区里都有一个 Tensor Core，擅长做矩阵乘加。比如训练大模型时，输入和权重常常要做矩阵乘法，这类计算可以用 Tensor Core 加速。",
+      "from": 2867,
+      "frames": 359,
+      "captions": [
+        {
+          "text": "每个分区里都有一个 Tensor Core，",
+          "startMs": 475,
+          "endMs": 2700,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "擅长做矩阵乘加。",
+          "startMs": 2700,
+          "endMs": 4300,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "比如训练大模型时，",
+          "startMs": 4300,
+          "endMs": 6050,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "输入和权重常常要做矩阵乘法，",
+          "startMs": 6050,
+          "endMs": 8887.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这类计算可以用 Tensor Core 加速。",
+          "startMs": 8887.5,
+          "endMs": 11342.5,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "cuda",
+      "title": "CUDA Core：逐个数值计算",
+      "narration": "CUDA Core 也是计算单元，但更适合处理通用的数值运算。比如两个数组对应位置逐个相加，就可以由 CUDA Core 来做。同一个模型里的计算可能用到两种单元，具体取决于算子实现。",
+      "from": 3226,
+      "frames": 442,
+      "captions": [
+        {
+          "text": "CUDA Core 也是计算单元，",
+          "startMs": 462.5,
+          "endMs": 2362.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "但更适合处理通用的数值运算。",
+          "startMs": 2362.5,
+          "endMs": 4787.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "比如两个数组对应位置逐个相加，",
+          "startMs": 4787.5,
+          "endMs": 7887.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就可以由 CUDA Core 来做。",
+          "startMs": 7887.5,
+          "endMs": 9500,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "同一个模型里的计算可能用到两种单元，",
+          "startMs": 9500,
+          "endMs": 12525,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "具体取决于算子实现。",
+          "startMs": 12525,
+          "endMs": 14092.5,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "register",
+      "title": "寄存器：线程的临时数据",
+      "narration": "计算时，每个线程还需要暂存自己正在使用的数字。例如，一次计算还没结束的中间结果，可以放在寄存器里，供这个线程反复使用。寄存器在 SM 内，容量很小，通常由编译器分配。",
+      "from": 3668,
+      "frames": 492,
+      "captions": [
+        {
+          "text": "计算时，",
+          "startMs": 387.5,
+          "endMs": 1425,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每个线程还需要暂存自己正在使用的数字。",
+          "startMs": 1425,
+          "endMs": 4475,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "例如，",
+          "startMs": 4475,
+          "endMs": 5375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一次计算还没结束的中间结果，",
+          "startMs": 5375,
+          "endMs": 8050,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "可以放在寄存器里，",
+          "startMs": 8050,
+          "endMs": 9525,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "供这个线程反复使用。",
+          "startMs": 9525,
+          "endMs": 11450,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "寄存器在 SM 内，",
+          "startMs": 11450,
+          "endMs": 13225,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "容量很小，",
+          "startMs": 13225,
+          "endMs": 14225,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "通常由编译器分配。",
+          "startMs": 14225,
+          "endMs": 15755,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "shared",
+      "title": "同一个线程块怎样使用共享内存",
+      "narration": "同一个线程块里的线程，可以在 SM 的共享内存里交换数据。图里只画其中两个线程。线程一从全局内存读到数据 A，把它保存在自己的寄存器里。然后，线程一把 A 写到共享内存。两个线程都等到同步完成，再继续读，确保能看到刚才写入的数据。现在，两个线程都能从共享内存读到 A。那份数据还留在原处，后面还能用。这一块空间由程序安排读写。L 一数据缓存则由硬件按缓存策略管理。",
+      "from": 4160,
+      "frames": 1076,
+      "captions": [
+        {
+          "text": "同一个线程块里的线程，",
+          "startMs": 318,
+          "endMs": 2049.5833000000002,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "可以在 SM 的共享内存里交换数据。",
+          "startMs": 2049.5833000000002,
+          "endMs": 4917.9583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "图里只画其中两个线程。",
+          "startMs": 4917.9583,
+          "endMs": 7558.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "线程一从全局内存读到数据 A，",
+          "startMs": 7558.25,
+          "endMs": 10354.375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把它保存在自己的寄存器里。",
+          "startMs": 10354.375,
+          "endMs": 12180.9583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "然后，",
+          "startMs": 12180.9583,
+          "endMs": 13139.2083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "线程一把 A 写到共享内存。",
+          "startMs": 13139.2083,
+          "endMs": 15472.4166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两个线程都等到同步完成，",
+          "startMs": 15472.4166,
+          "endMs": 17974.9583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再继续读，",
+          "startMs": 17974.9583,
+          "endMs": 19225.3333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "确保能看到刚才写入的数据。",
+          "startMs": 19225.3333,
+          "endMs": 21360.875,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "现在，",
+          "startMs": 21360.875,
+          "endMs": 22262.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两个线程都能从共享内存读到 A。",
+          "startMs": 22262.25,
+          "endMs": 25414.5833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "那份数据还留在原处，",
+          "startMs": 25414.5833,
+          "endMs": 27809.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "后面还能用。",
+          "startMs": 27809.125,
+          "endMs": 29020.4166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这一块空间由程序安排读写。",
+          "startMs": 29020.4166,
+          "endMs": 31696.375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "L1 数据缓存则由硬件按缓存策略管理。",
+          "startMs": 31696.375,
+          "endMs": 35216.66666666667,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "flow",
+      "title": "把这些模块连起来",
+      "narration": "把刚才这些部分连起来看。显存里放着输入和参数，计算时，GPU 取出当前需要的一小块数据。在这个例子里，一部分数据放进共享内存，供同一个线程块里的线程重复使用。Tensor Core 可以用输入和参数做矩阵计算。线程正在使用的临时值，可以放在寄存器中。计算完成后，需要保留的结果可以写入显存，供后续计算使用。实际数据路径会随算子实现和缓存状态变化。",
+      "from": 5236,
+      "frames": 939,
+      "captions": [
+        {
+          "text": "把刚才这些部分连起来看。",
+          "startMs": 375,
+          "endMs": 2450,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "显存里放着输入和参数，",
+          "startMs": 2450,
+          "endMs": 4550,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "计算时，",
+          "startMs": 4550,
+          "endMs": 5512.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "GPU 取出当前需要的一小块数据。",
+          "startMs": 5512.5,
+          "endMs": 8387.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "在这个例子里，",
+          "startMs": 8387.5,
+          "endMs": 9587.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一部分数据放进共享内存，",
+          "startMs": 9587.5,
+          "endMs": 12100,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "供同一个线程块里的线程重复使用。",
+          "startMs": 12100,
+          "endMs": 14900,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "Tensor Core 可以用输入和参数做矩阵计算。",
+          "startMs": 14900,
+          "endMs": 18400,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "线程正在使用的临时值，",
+          "startMs": 18400,
+          "endMs": 20350,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "可以放在寄存器中。",
+          "startMs": 20350,
+          "endMs": 21712.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "计算完成后，",
+          "startMs": 21712.5,
+          "endMs": 22962.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "需要保留的结果可以写入显存，",
+          "startMs": 22962.5,
+          "endMs": 25337.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "供后续计算使用。",
+          "startMs": 25337.5,
+          "endMs": 26737.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "实际数据路径会随算子实现和缓存状态变化。",
+          "startMs": 26737.5,
+          "endMs": 30680,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "nvlink",
+      "title": "八张 GPU 怎样通过 NVLink 连接",
+      "narration": "多张 GPU 训练时，还需要彼此交换数据。以 HGX H 一百八卡系统为例，八张 GPU 通过 NVLink 接入四颗 NVSwitch 交换芯片。比如 GPU 零发出的数据，可以先到一颗 NVSwitch，再转给 GPU 一。",
+      "from": 6175,
+      "frames": 504,
+      "captions": [
+        {
+          "text": "多张 GPU 训练时，",
+          "startMs": 375,
+          "endMs": 2075,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "还需要彼此交换数据。",
+          "startMs": 2075,
+          "endMs": 3750,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "以 HGX H100 八卡系统为例，",
+          "startMs": 3750,
+          "endMs": 6662.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八张 GPU 通过 NVLink 接入四颗 NVSwitch 交换芯片。",
+          "startMs": 6662.5,
+          "endMs": 11112.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "比如 GPU 0发出的数据，",
+          "startMs": 11112.5,
+          "endMs": 13037.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "可以先到一颗 NVSwitch，",
+          "startMs": 13037.5,
+          "endMs": 14962.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再转给 GPU 1。",
+          "startMs": 14962.5,
+          "endMs": 16180,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "pcie",
+      "title": "PCIe 连接服务器中的设备",
+      "narration": "GPU 也要和服务器里的其他设备交换数据。比如 CPU 准备的训练数据，可以从主机内存经 PCIe 传到 GPU。在支持直接访问的配置下，网卡也可以通过 PCIe 从 GPU 显存读取数据，再发往服务器网络。图中是一种简化连接，实际路径取决于机器配置。",
+      "from": 6679,
+      "frames": 637,
+      "captions": [
+        {
+          "text": "GPU 也要和服务器里的其他设备交换数据。",
+          "startMs": 462.5,
+          "endMs": 3775,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "比如 CPU 准备的训练数据，",
+          "startMs": 3775,
+          "endMs": 5737.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "可以从主机内存经 PCIe 传到 GPU。",
+          "startMs": 5737.5,
+          "endMs": 8987.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "在支持直接访问的配置下，",
+          "startMs": 8987.5,
+          "endMs": 11175,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "网卡也可以通过 PCIe 从 GPU 显存读取数据，",
+          "startMs": 11175,
+          "endMs": 15062.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再发往服务器网络。",
+          "startMs": 15062.5,
+          "endMs": 16475,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "图中是一种简化连接，",
+          "startMs": 16475,
+          "endMs": 18612.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "实际路径取决于机器配置。",
+          "startMs": 18612.5,
+          "endMs": 20605,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "cluster",
+      "title": "四台服务器怎样交换数据",
+      "narration": "把视角拉远，一共四台服务器，每台有八张 GPU。比如第一台的 GPU 要向第二台发送数据，可以经本机网卡送上服务器网络，再由对方网卡送到目标 GPU。实际路径取决于机器和网络配置。",
+      "from": 7316,
+      "frames": 494,
+      "captions": [
+        {
+          "text": "把视角拉远，",
+          "startMs": 312.5,
+          "endMs": 1450,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一共四台服务器，",
+          "startMs": 1450,
+          "endMs": 2875,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每台有八张 GPU。",
+          "startMs": 2875,
+          "endMs": 4775,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "比如第一台的 GPU 要向第二台发送数据，",
+          "startMs": 4775,
+          "endMs": 7975,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "可以经本机网卡送上服务器网络，",
+          "startMs": 7975,
+          "endMs": 10525,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再由对方网卡送到目标 GPU。",
+          "startMs": 10525,
+          "endMs": 13225,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "实际路径取决于机器和网络配置。",
+          "startMs": 13225,
+          "endMs": 15842.5,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "refs",
+      "title": "参考资料",
+      "narration": "硬件配置和模块作用参考英伟达的 H 一百架构资料与 CUDA 文档。图中的数据路径是简化示意，实际使用方式取决于系统和算子实现。",
+      "from": 7810,
+      "frames": 357,
+      "captions": [
+        {
+          "text": "硬件配置和模块作用参考英伟达的 H100 架构资料与 CUDA 文档。",
+          "startMs": 387.5,
+          "endMs": 5612.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "图中的数据路径是简化示意，",
+          "startMs": 5612.5,
+          "endMs": 8137.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "实际使用方式取决于系统和算子实现。",
+          "startMs": 8137.5,
+          "endMs": 11255,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "memoryl1",
+      "start": 1153,
+      "end": 1246
+    },
+    {
+      "kind": "memoryl2",
+      "start": 1246,
+      "end": 1376
+    },
+    {
+      "kind": "memoryctl",
+      "start": 1376,
+      "end": 1488
+    },
+    {
+      "kind": "l1miss",
+      "start": 1607,
+      "end": 1718
+    },
+    {
+      "kind": "l2miss",
+      "start": 1718,
+      "end": 1829
+    },
+    {
+      "kind": "hbmread",
+      "start": 1829,
+      "end": 1962
+    },
+    {
+      "kind": "memreturn",
+      "start": 1962,
+      "end": 2092
+    },
+    {
+      "kind": "request2",
+      "start": 2092,
+      "end": 2233
+    },
+    {
+      "kind": "l2hit",
+      "start": 2233,
+      "end": 2319
+    },
+    {
+      "kind": "hitreturn",
+      "start": 2319,
+      "end": 2450
+    },
+    {
+      "kind": "zoom",
+      "start": 2482,
+      "end": 2672
+    },
+    {
+      "kind": "tensor",
+      "start": 3049,
+      "end": 3207
+    },
+    {
+      "kind": "cuda",
+      "start": 3370,
+      "end": 3511
+    },
+    {
+      "kind": "reg",
+      "start": 3829,
+      "end": 4012
+    },
+    {
+      "kind": "sharedload",
+      "start": 4387,
+      "end": 4525
+    },
+    {
+      "kind": "sharedstore",
+      "start": 4525,
+      "end": 4624
+    },
+    {
+      "kind": "sharedsync",
+      "start": 4624,
+      "end": 4801
+    },
+    {
+      "kind": "sharedread",
+      "start": 4801,
+      "end": 5031
+    },
+    {
+      "kind": "flowread",
+      "start": 5401,
+      "end": 5488
+    },
+    {
+      "kind": "flowcompute",
+      "start": 5488,
+      "end": 5683
+    },
+    {
+      "kind": "flowtensor",
+      "start": 5683,
+      "end": 5788
+    },
+    {
+      "kind": "flowregister",
+      "start": 5788,
+      "end": 5887
+    },
+    {
+      "kind": "flowwrite",
+      "start": 5887,
+      "end": 6038
+    },
+    {
+      "kind": "nvlinks",
+      "start": 6375,
+      "end": 6508
+    },
+    {
+      "kind": "nvpacket",
+      "start": 6508,
+      "end": 6660
+    },
+    {
+      "kind": "pcieinput",
+      "start": 6792,
+      "end": 6949
+    },
+    {
+      "kind": "pcienet",
+      "start": 6949,
+      "end": 7173
+    },
+    {
+      "kind": "clustertransfer",
+      "start": 7459,
+      "end": 7713
+    }
+  ]
+}

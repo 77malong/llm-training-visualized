@@ -1,0 +1,865 @@
+{
+  "fps": 30,
+  "frames": 3206,
+  "scenes": [
+    {
+      "id": "intro",
+      "narration": "这段视频讲双二叉树全归约。还是八张卡，这次每张卡有两个数。第一列从一到八，第二列从十到八十。",
+      "captions": [
+        {
+          "text": "这段视频讲双二叉树全归约。",
+          "startMs": 292.375,
+          "endMs": 2686.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "还是八张卡，",
+          "startMs": 3155.5,
+          "endMs": 4024.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这次每张卡有两个数。",
+          "startMs": 4320.75,
+          "endMs": 5740.249,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第一列从一到八，",
+          "startMs": 6216.958,
+          "endMs": 7308.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第二列从十到八十。",
+          "startMs": 7541.083,
+          "endMs": 8897.041,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 304
+    },
+    {
+      "id": "split",
+      "narration": "把第一列交给青色的树，第二列交给橙色的树。两棵都是逻辑树，都包含这八张卡。左右只是同一组显卡的两种通信视图。",
+      "captions": [
+        {
+          "text": "把第一列交给青色的树，",
+          "startMs": 292.375,
+          "endMs": 1807.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第二列交给橙色的树。",
+          "startMs": 2050.833,
+          "endMs": 3343.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两棵都是逻辑树，",
+          "startMs": 3812.291,
+          "endMs": 4913.957,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "都包含这八张卡。",
+          "startMs": 5210.583,
+          "endMs": 6259.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "左右只是同一组显卡的两种通信视图。",
+          "startMs": 6736,
+          "endMs": 9627.957,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 304,
+      "frames": 325
+    },
+    {
+      "id": "roles",
+      "narration": "为什么要两棵树？一棵树里，中间节点要接收和转发，叶子承担的工作较少。第二棵树把角色换过来，两棵树各处理一半数据。比如二号卡，在左边负责转发，在右边就是叶子。",
+      "captions": [
+        {
+          "text": "为什么要两棵树？",
+          "startMs": 292.375,
+          "endMs": 1330.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一棵树里，",
+          "startMs": 1799.583,
+          "endMs": 2466.957,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "中间节点要接收和转发，",
+          "startMs": 2784.75,
+          "endMs": 4363.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "叶子承担的工作较少。",
+          "startMs": 4649.166,
+          "endMs": 5846.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第二棵树把角色换过来，",
+          "startMs": 6333.458,
+          "endMs": 7784.749,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两棵树各处理一半数据。",
+          "startMs": 8070.75,
+          "endMs": 9553.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "比如二号卡，",
+          "startMs": 10041.083,
+          "endMs": 10994.499,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "在左边负责转发，",
+          "startMs": 11238.125,
+          "endMs": 12371.624,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "在右边就是叶子。",
+          "startMs": 12551.708,
+          "endMs": 13685.166,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 629,
+      "frames": 447
+    },
+    {
+      "id": "leaf",
+      "narration": "先看左边。一号和三号卡，把二和四发给二号卡，加上本地的三，得到九。右边同时处理第二列，六十加七十加五十，得到一百八十。",
+      "captions": [
+        {
+          "text": "先看左边。",
+          "startMs": 292.375,
+          "endMs": 1076.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一号和三号卡，",
+          "startMs": 1555.916,
+          "endMs": 2647.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把二和四发给二号卡，",
+          "startMs": 2943.625,
+          "endMs": 4500.875,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "加上本地的三，",
+          "startMs": 4829.25,
+          "endMs": 5782.624,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到九。",
+          "startMs": 5941.541,
+          "endMs": 6428.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "右边同时处理第二列，",
+          "startMs": 6894.916,
+          "endMs": 8356.791000000001,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "六十加七十加五十，",
+          "startMs": 8579.25,
+          "endMs": 9988.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到一百八十。",
+          "startMs": 10157.625,
+          "endMs": 11110.999,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1076,
+      "frames": 370
+    },
+    {
+      "id": "middle",
+      "narration": "其他分支也这样算。部分和继续向上，在接收卡里加上本地数。左边汇成三十五，右边汇成二百八十。",
+      "captions": [
+        {
+          "text": "其他分支也这样算。",
+          "startMs": 292.375,
+          "endMs": 1436.416,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "部分和继续向上，",
+          "startMs": 1894.916,
+          "endMs": 3102.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "在接收卡里加上本地数。",
+          "startMs": 3314.416,
+          "endMs": 5125.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "左边汇成三十五，",
+          "startMs": 5613.125,
+          "endMs": 6863.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "右边汇成二百八十。",
+          "startMs": 7053.833,
+          "endMs": 8399.124,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1446,
+      "frames": 289
+    },
+    {
+      "id": "root",
+      "narration": "最后，零号卡算一加三十五，得到三十六。七号卡算八十加二百八十，得到三百六十。两个位置的总和，都算出来了。",
+      "captions": [
+        {
+          "text": "最后，",
+          "startMs": 292.375,
+          "endMs": 758.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "零号卡算一加三十五，",
+          "startMs": 1055.083,
+          "endMs": 2622.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三十六。",
+          "startMs": 2802.958,
+          "endMs": 3533.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "七号卡算八十加二百八十，",
+          "startMs": 4002.958,
+          "endMs": 5920.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三百六十。",
+          "startMs": 6079.25,
+          "endMs": 7085.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两个位置的总和，",
+          "startMs": 7572.875,
+          "endMs": 8610.999,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "都算出来了。",
+          "startMs": 8844.083,
+          "endMs": 9532.624,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1735,
+      "frames": 322
+    },
+    {
+      "id": "down",
+      "narration": "再沿各自的树向下分发。青色的三十六，写回每张卡的第一个位置。橙色的三百六十，写回第二个位置。收到结果的卡继续转发，直到两棵树都传完。",
+      "captions": [
+        {
+          "text": "再沿各自的树向下分发。",
+          "startMs": 292.375,
+          "endMs": 1891.958,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "青色的三十六，",
+          "startMs": 2371.625,
+          "endMs": 3346.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "写回每张卡的第一个位置。",
+          "startMs": 3558.041,
+          "endMs": 5200,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "橙色的三百六十，",
+          "startMs": 5687.291,
+          "endMs": 7022.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "写回第二个位置。",
+          "startMs": 7180.916,
+          "endMs": 8272.041000000001,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "收到结果的卡继续转发，",
+          "startMs": 8759.333,
+          "endMs": 10242.374,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "直到两棵树都传完。",
+          "startMs": 10539,
+          "endMs": 11831.374,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 2057,
+      "frames": 392
+    },
+    {
+      "id": "end",
+      "narration": "回到这八张卡。现在，每张卡都拿到了完整数组，三十六、三百六十。两棵树各负责一部分数据，一起完成全归约。",
+      "captions": [
+        {
+          "text": "回到这八张卡。",
+          "startMs": 292.375,
+          "endMs": 1383.457,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "现在，",
+          "startMs": 1852.541,
+          "endMs": 2339.832,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡都拿到了完整数组，",
+          "startMs": 2689.416,
+          "endMs": 4394.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三十六、三百六十。",
+          "startMs": 4638.541,
+          "endMs": 6174.582,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两棵树各负责一部分数据，",
+          "startMs": 6661.875,
+          "endMs": 8356.791000000001,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一起完成全归约。",
+          "startMs": 8600.416,
+          "endMs": 9733.916,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 2449,
+      "frames": 329
+    },
+    {
+      "id": "refs",
+      "narration": "双树分工参考桑德斯等人的期刊论文。这组八卡连法按固定代码生成，第二棵树把编号镜像映射。这里展示逻辑关系，实际运行还会考虑硬件拓扑和通信通道。",
+      "captions": [
+        {
+          "text": "双树分工参考桑德斯等人的期刊论文。",
+          "startMs": 292.375,
+          "endMs": 2951.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这组八卡连法按固定代码生成，",
+          "startMs": 3430.916,
+          "endMs": 5761.458,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第二棵树把编号镜像映射。",
+          "startMs": 6111,
+          "endMs": 7954.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里展示逻辑关系，",
+          "startMs": 8441.541,
+          "endMs": 9680.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "实际运行还会考虑硬件拓扑和通信通道。",
+          "startMs": 9998.708,
+          "endMs": 13060.166,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 2778,
+      "frames": 428
+    }
+  ],
+  "events": [
+    {
+      "phase": "reduce",
+      "col": 0,
+      "sources": [
+        1,
+        3
+      ],
+      "to": 2,
+      "base": 3,
+      "values": [
+        2,
+        4
+      ],
+      "result": 9,
+      "start": 1087,
+      "arrive": 1158,
+      "end": 1271
+    },
+    {
+      "phase": "reduce",
+      "col": 0,
+      "sources": [
+        5,
+        7
+      ],
+      "to": 6,
+      "base": 7,
+      "values": [
+        6,
+        8
+      ],
+      "result": 21,
+      "start": 1087,
+      "arrive": 1158,
+      "end": 1271
+    },
+    {
+      "phase": "reduce",
+      "col": 1,
+      "sources": [
+        6,
+        4
+      ],
+      "to": 5,
+      "base": 60,
+      "values": [
+        70,
+        50
+      ],
+      "result": 180,
+      "start": 1087,
+      "arrive": 1238,
+      "end": 1397
+    },
+    {
+      "phase": "reduce",
+      "col": 1,
+      "sources": [
+        2,
+        0
+      ],
+      "to": 1,
+      "base": 20,
+      "values": [
+        30,
+        10
+      ],
+      "result": 60,
+      "start": 1087,
+      "arrive": 1238,
+      "end": 1397
+    },
+    {
+      "phase": "reduce",
+      "col": 0,
+      "sources": [
+        2,
+        6
+      ],
+      "to": 4,
+      "base": 5,
+      "values": [
+        9,
+        21
+      ],
+      "result": 35,
+      "start": 1460,
+      "arrive": 1575,
+      "end": 1631
+    },
+    {
+      "phase": "reduce",
+      "col": 1,
+      "sources": [
+        5,
+        1
+      ],
+      "to": 3,
+      "base": 40,
+      "values": [
+        180,
+        60
+      ],
+      "result": 280,
+      "start": 1460,
+      "arrive": 1575,
+      "end": 1674
+    },
+    {
+      "phase": "reduce",
+      "col": 0,
+      "sources": [
+        4
+      ],
+      "to": 0,
+      "base": 1,
+      "values": [
+        35
+      ],
+      "result": 36,
+      "start": 1744,
+      "arrive": 1806,
+      "end": 1836
+    },
+    {
+      "phase": "reduce",
+      "col": 1,
+      "sources": [
+        3
+      ],
+      "to": 7,
+      "base": 80,
+      "values": [
+        280
+      ],
+      "result": 360,
+      "start": 1744,
+      "arrive": 1866,
+      "end": 1934
+    },
+    {
+      "phase": "copy",
+      "col": 0,
+      "sources": [
+        0
+      ],
+      "to": 4,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 2076,
+      "arrive": 2162,
+      "end": 2162
+    },
+    {
+      "phase": "copy",
+      "col": 1,
+      "sources": [
+        7
+      ],
+      "to": 3,
+      "base": 0,
+      "values": [
+        360
+      ],
+      "result": 360,
+      "start": 2076,
+      "arrive": 2162,
+      "end": 2162
+    },
+    {
+      "phase": "copy",
+      "col": 0,
+      "sources": [
+        4
+      ],
+      "to": 2,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 2186,
+      "arrive": 2272,
+      "end": 2272
+    },
+    {
+      "phase": "copy",
+      "col": 1,
+      "sources": [
+        3
+      ],
+      "to": 5,
+      "base": 0,
+      "values": [
+        360
+      ],
+      "result": 360,
+      "start": 2186,
+      "arrive": 2272,
+      "end": 2272
+    },
+    {
+      "phase": "copy",
+      "col": 0,
+      "sources": [
+        4
+      ],
+      "to": 6,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 2186,
+      "arrive": 2272,
+      "end": 2272
+    },
+    {
+      "phase": "copy",
+      "col": 1,
+      "sources": [
+        3
+      ],
+      "to": 1,
+      "base": 0,
+      "values": [
+        360
+      ],
+      "result": 360,
+      "start": 2186,
+      "arrive": 2272,
+      "end": 2272
+    },
+    {
+      "phase": "copy",
+      "col": 0,
+      "sources": [
+        2
+      ],
+      "to": 1,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 2296,
+      "arrive": 2382,
+      "end": 2382
+    },
+    {
+      "phase": "copy",
+      "col": 1,
+      "sources": [
+        5
+      ],
+      "to": 6,
+      "base": 0,
+      "values": [
+        360
+      ],
+      "result": 360,
+      "start": 2296,
+      "arrive": 2382,
+      "end": 2382
+    },
+    {
+      "phase": "copy",
+      "col": 0,
+      "sources": [
+        2
+      ],
+      "to": 3,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 2296,
+      "arrive": 2382,
+      "end": 2382
+    },
+    {
+      "phase": "copy",
+      "col": 1,
+      "sources": [
+        5
+      ],
+      "to": 4,
+      "base": 0,
+      "values": [
+        360
+      ],
+      "result": 360,
+      "start": 2296,
+      "arrive": 2382,
+      "end": 2382
+    },
+    {
+      "phase": "copy",
+      "col": 0,
+      "sources": [
+        6
+      ],
+      "to": 5,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 2296,
+      "arrive": 2382,
+      "end": 2382
+    },
+    {
+      "phase": "copy",
+      "col": 1,
+      "sources": [
+        1
+      ],
+      "to": 2,
+      "base": 0,
+      "values": [
+        360
+      ],
+      "result": 360,
+      "start": 2296,
+      "arrive": 2382,
+      "end": 2382
+    },
+    {
+      "phase": "copy",
+      "col": 0,
+      "sources": [
+        6
+      ],
+      "to": 7,
+      "base": 0,
+      "values": [
+        36
+      ],
+      "result": 36,
+      "start": 2296,
+      "arrive": 2382,
+      "end": 2382
+    },
+    {
+      "phase": "copy",
+      "col": 1,
+      "sources": [
+        1
+      ],
+      "to": 0,
+      "base": 0,
+      "values": [
+        360
+      ],
+      "result": 360,
+      "start": 2296,
+      "arrive": 2382,
+      "end": 2382
+    }
+  ],
+  "parents": [
+    [
+      -1,
+      2,
+      4,
+      2,
+      0,
+      6,
+      4,
+      6
+    ],
+    [
+      1,
+      3,
+      1,
+      7,
+      5,
+      3,
+      5,
+      -1
+    ]
+  ]
+}

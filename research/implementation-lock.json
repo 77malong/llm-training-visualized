@@ -1,0 +1,19 @@
+{
+  "recorded_date": "2026-10-26",
+  "purpose": "read_only_source_reference_for_animation",
+  "training_execution": false,
+  "megatron": {
+    "repository": "https://github.com/NVIDIA/Megatron-LM",
+    "tag": "core_v0.16.1",
+    "commit": "55ac7082517c3878ae653c07c09c534b8aed49f6",
+    "local_path": "vendor/Megatron-LM"
+  },
+  "transformer_engine": {
+    "repository": "https://github.com/NVIDIA/TransformerEngine",
+    "commit": "5671fd3675906cda1ade26c24a65d3dedd88eb89",
+    "local_path": "vendor/TransformerEngine",
+    "selection": "Megatron pyproject.toml source pin"
+  },
+  "training_runtime": "not_required_not_deployed",
+  "scope": "Source identity only; not a claim of runtime compatibility or complete source review."
+}

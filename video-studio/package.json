@@ -1,0 +1,45 @@
+{
+  "name": "video-studio",
+  "version": "1.0.0",
+  "description": "四机八卡大模型并行训练课程：中文配音、字幕与 Remotion 动画制作",
+  "repository": {"type": "git", "url": "git+https://github.com/77malong/llm-training-visualized.git", "directory": "video-studio"},
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/bundler": "4.0.538",
+    "@remotion/captions": "4.0.538",
+    "@remotion/cli": "4.0.538",
+    "@remotion/fonts": "4.0.538",
+    "@remotion/media": "4.0.538",
+    "@remotion/renderer": "4.0.538",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.538"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.538",
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "eslint": "10.12.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "node scripts/studio.mjs",
+    "check": "tsc --noEmit",
+    "normalize": "node scripts/normalize.mjs",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "prepare:e03": "node scripts/prepare-e03.mjs",
+    "frames:e03": "node scripts/render-e03.mjs --stills",
+    "render:e03": "node scripts/render-e03.mjs",
+    "make:e03": "node scripts/make-e03.mjs"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

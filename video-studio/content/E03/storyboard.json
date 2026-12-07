@@ -1,0 +1,122 @@
+{
+  "status": "draft_not_rendered",
+  "target_seconds": 122,
+  "scenes": [
+    {
+      "id": "S01",
+      "draft_start": 0,
+      "draft_duration": 12,
+      "title": "四机八卡",
+      "visual": "四个机框，每框八卡；始终保持 S0–S3 的固定位置。",
+      "label": "32 GPU · 1 optimizer step",
+      "evidence": [
+        "C01"
+      ],
+      "timing_status": "retime_after_tts",
+      "inset": "persistent 4x8 topology",
+      "subtitle_rule": "bottom safe area; never overlap diagram labels"
+    },
+    {
+      "id": "S02",
+      "draft_start": 12,
+      "draft_duration": 16,
+      "title": "模型复制，数据划分",
+      "visual": "32 卡均显示完整模型标识 θ_t；64 张数据卡成对进入，每卡样本 ID 可查。",
+      "label": "64 = 32 × 2 × 1",
+      "evidence": [
+        "C01",
+        "C02"
+      ],
+      "timing_status": "retime_after_tts",
+      "inset": "persistent 4x8 topology",
+      "subtitle_rule": "bottom safe area; never overlap diagram labels"
+    },
+    {
+      "id": "S03",
+      "draft_start": 28,
+      "draft_duration": 15,
+      "title": "前向",
+      "visual": "保留四机小地图；放大 rank 0，先清梯度，再将数据穿过 16 层折叠模型，留下激活标记。",
+      "label": "输入 → 模型各层 → logits",
+      "evidence": [
+        "C03"
+      ],
+      "timing_status": "retime_after_tts",
+      "inset": "persistent 4x8 topology",
+      "subtitle_rule": "bottom safe area; never overlap diagram labels"
+    },
+    {
+      "id": "S04",
+      "draft_start": 43,
+      "draft_duration": 13,
+      "title": "局部损失",
+      "visual": "预测与移位目标并排；展示 2×16 有效位置，输出局部平均 loss；θ_t 不变。",
+      "label": "L_r = 本卡 32 个位置的平均损失",
+      "evidence": [
+        "C02",
+        "C03"
+      ],
+      "timing_status": "retime_after_tts",
+      "inset": "persistent 4x8 topology",
+      "subtitle_rule": "bottom safe area; never overlap diagram labels"
+    },
+    {
+      "id": "S05",
+      "draft_start": 56,
+      "draft_duration": 19,
+      "title": "反向求导",
+      "visual": "从 loss 导数开始反向；dX 回前层，dW 存对应层旁；缩回全景显示 32 份局部梯度。",
+      "label": "dX：向前层传递 · dW：参数梯度",
+      "evidence": [
+        "C03"
+      ],
+      "timing_status": "retime_after_tts",
+      "inset": "persistent 4x8 topology",
+      "subtitle_rule": "bottom safe area; never overlap diagram labels"
+    },
+    {
+      "id": "S06",
+      "draft_start": 75,
+      "draft_duration": 19,
+      "title": "梯度同步",
+      "visual": "用虚线框圈定全部 rank 表示一个 DP 组；汇总关系以逻辑图叠层表示，不指定中心 GPU。",
+      "label": "g = (g₀ + … + g₃₁) / 32",
+      "evidence": [
+        "C02",
+        "C04"
+      ],
+      "timing_status": "retime_after_tts",
+      "inset": "persistent 4x8 topology",
+      "subtitle_rule": "bottom safe area; never overlap diagram labels"
+    },
+    {
+      "id": "S07",
+      "draft_start": 94,
+      "draft_duration": 16,
+      "title": "一致更新",
+      "visual": "同步完成后各卡更新参数与状态；参数版本逐卡从 t 切到 t+1，完成标记等待全部更新。",
+      "label": "相同参数 + 状态 + 梯度 + 规则 → 相同新参数",
+      "evidence": [
+        "C05"
+      ],
+      "timing_status": "retime_after_tts",
+      "inset": "persistent 4x8 topology",
+      "subtitle_rule": "bottom safe area; never overlap diagram labels"
+    },
+    {
+      "id": "S08",
+      "draft_start": 110,
+      "draft_duration": 12,
+      "title": "完整 step 与下一步",
+      "visual": "回放流程条，在 update 后点亮完成；下一步边界显示待清梯度，旁注后续介绍重叠。",
+      "label": "前向 → loss → 反向 → 同步 → 更新",
+      "evidence": [
+        "C03",
+        "C05"
+      ],
+      "timing_status": "retime_after_tts",
+      "inset": "persistent 4x8 topology",
+      "subtitle_rule": "bottom safe area; never overlap diagram labels"
+    }
+  ]
+}

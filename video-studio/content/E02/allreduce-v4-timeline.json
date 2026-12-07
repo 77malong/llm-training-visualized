@@ -1,0 +1,257 @@
+{
+  "fps": 30,
+  "frames": 1678,
+  "scenes": [
+    {
+      "id": "intro",
+      "narration": "八张卡各算出一份梯度，接下来要把它们加起来，而且每张卡都要拿到结果。这个操作就是全归约，也叫 All Reduce。我们用八个小数组来看。",
+      "captions": [
+        {
+          "text": "八张卡各算出一份梯度，",
+          "startMs": 292.375,
+          "endMs": 2019.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "接下来要把它们加起来，",
+          "startMs": 2019.083,
+          "endMs": 3516.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "而且每张卡都要拿到结果。",
+          "startMs": 3555.083,
+          "endMs": 5804.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这个操作就是全归约，",
+          "startMs": 5983.916,
+          "endMs": 7572.875,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也叫 All Reduce。",
+          "startMs": 7572.875,
+          "endMs": 8995.749,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们用八个小数组来看。",
+          "startMs": 9183.041,
+          "endMs": 10722.458,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 346
+    },
+    {
+      "id": "first",
+      "narration": "先看第一个位置。把这八个数取出来，一到八，相加得到三十六。再把三十六放回每张卡的第一个位置。",
+      "captions": [
+        {
+          "text": "先看第一个位置。",
+          "startMs": 292.375,
+          "endMs": 1609.333,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把这八个数取出来，",
+          "startMs": 1789,
+          "endMs": 3127.124,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一到八，",
+          "startMs": 3166.083,
+          "endMs": 3907.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "相加得到三十六。",
+          "startMs": 3907.625,
+          "endMs": 5224.541,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再把三十六放回每张卡的第一个位置。",
+          "startMs": 5411.875,
+          "endMs": 8158.875,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 346,
+      "frames": 270
+    },
+    {
+      "id": "second",
+      "narration": "接着取第二个位置。二、四，一直到十六，相加得到七十二，放回每张卡的第二个位置。",
+      "captions": [
+        {
+          "text": "接着取第二个位置。",
+          "startMs": 292.375,
+          "endMs": 1725.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "二、四，",
+          "startMs": 1905.5,
+          "endMs": 3158.875,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一直到十六，",
+          "startMs": 3166.083,
+          "endMs": 4193.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "相加得到七十二，",
+          "startMs": 4193.625,
+          "endMs": 5464.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "放回每张卡的第二个位置。",
+          "startMs": 5464.833,
+          "endMs": 7417.375,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 616,
+      "frames": 247
+    },
+    {
+      "id": "third",
+      "narration": "最后取第三个位置。八个一相加得到八，放回第三个位置。现在，八张卡都拿到了完整数组。",
+      "captions": [
+        {
+          "text": "最后取第三个位置。",
+          "startMs": 292.375,
+          "endMs": 1852.958,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八个一相加得到八，",
+          "startMs": 2032.625,
+          "endMs": 3409.75,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "放回第三个位置。",
+          "startMs": 3409.75,
+          "endMs": 4747.916,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "现在，",
+          "startMs": 4935.166,
+          "endMs": 5722.457,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八张卡都拿到了完整数组。",
+          "startMs": 5793.208,
+          "endMs": 7766.958,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 863,
+      "frames": 257
+    },
+    {
+      "id": "tensor",
+      "narration": "二维矩阵、更高维的张量，也都是按对应位置归约，结果形状不变。各卡的数据形状、类型和位置含义要一致。",
+      "captions": [
+        {
+          "text": "二维矩阵、更高维的张量，",
+          "startMs": 292.375,
+          "endMs": 2389.833,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也都是按对应位置归约，",
+          "startMs": 2389.833,
+          "endMs": 4000,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "结果形状不变。",
+          "startMs": 4000,
+          "endMs": 5242.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "各卡的数据形状、类型和位置含义要一致。",
+          "startMs": 5411.875,
+          "endMs": 8847.458,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1120,
+      "frames": 290
+    },
+    {
+      "id": "ops",
+      "narration": "除了求和，还可以取最大值、最小值或计算乘积。汇总梯度时，同一个位置对应同一个参数的梯度。",
+      "captions": [
+        {
+          "text": "除了求和，",
+          "startMs": 292.375,
+          "endMs": 1214,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "还可以取最大值、最小值或计算乘积。",
+          "startMs": 1214,
+          "endMs": 4321.166,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "汇总梯度时，",
+          "startMs": 4500.833,
+          "endMs": 5623.708,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "同一个位置对应同一个参数的梯度。",
+          "startMs": 5623.708,
+          "endMs": 8105.916,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1410,
+      "frames": 268
+    }
+  ]
+}

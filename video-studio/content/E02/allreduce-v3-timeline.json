@@ -1,0 +1,271 @@
+{
+  "fps": 30,
+  "frames": 2369,
+  "scenes": [
+    {
+      "id": "intro",
+      "narration": "八张卡，每张卡上都有一个数组。我们想把这些数组按对应位置相加，再让每张卡都拿到完整的结果。这就是求和的全归约。",
+      "captions": [
+        {
+          "text": "八张卡，",
+          "startMs": 602.625,
+          "endMs": 1392.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每张卡上都有一个数组。",
+          "startMs": 1747.375,
+          "endMs": 3589.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们想把这些数组按对应位置相加，",
+          "startMs": 4197.375,
+          "endMs": 6881.582,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再让每张卡都拿到完整的结果。",
+          "startMs": 7197.375,
+          "endMs": 9394.75,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这就是求和的全归约。",
+          "startMs": 10000,
+          "endMs": 11894.75,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 0,
+      "frames": 415
+    },
+    {
+      "id": "first",
+      "narration": "先看第一个位置。把八张卡上这个位置的数相加，一加二，一直加到八，得到三十六。这个结果放在结果数组的第一个位置。",
+      "captions": [
+        {
+          "text": "先看第一个位置。",
+          "startMs": 602.625,
+          "endMs": 1865.791,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把八张卡上这个位置的数相加，",
+          "startMs": 2473.666,
+          "endMs": 4657.874,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一加二，",
+          "startMs": 4986.833,
+          "endMs": 5592.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一直加到八，",
+          "startMs": 5881.583,
+          "endMs": 6802.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到三十六。",
+          "startMs": 7092.125,
+          "endMs": 7947.375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这个结果放在结果数组的第一个位置。",
+          "startMs": 8552.625,
+          "endMs": 11644.75,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 415,
+      "frames": 408
+    },
+    {
+      "id": "rest",
+      "narration": "第二个位置也是一样，得到七十二。第三个位置得到八。三个位置分别算，结果数组就是三十六、七十二、八。",
+      "captions": [
+        {
+          "text": "第二个位置也是一样，",
+          "startMs": 602.625,
+          "endMs": 2010.5,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "得到七十二。",
+          "startMs": 2392.125,
+          "endMs": 3247.375,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第三个位置得到八。",
+          "startMs": 3855.25,
+          "endMs": 5421.083,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "三个位置分别算，",
+          "startMs": 6026.333,
+          "endMs": 7328.958,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "结果数组就是三十六、七十二、八。",
+          "startMs": 7750,
+          "endMs": 11118.416,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 823,
+      "frames": 391
+    },
+    {
+      "id": "result",
+      "narration": "操作完成后，八张卡都拿到这个完整的结果数组，数组的形状保持不变。",
+      "captions": [
+        {
+          "text": "操作完成后，",
+          "startMs": 602.625,
+          "endMs": 1655.25,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "八张卡都拿到这个完整的结果数组，",
+          "startMs": 2063.166,
+          "endMs": 4431.5830000000005,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "数组的形状保持不变。",
+          "startMs": 4760.541,
+          "endMs": 6510.499,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1214,
+      "frames": 254
+    },
+    {
+      "id": "tensor",
+      "narration": "换成二维矩阵，或者更高维的张量，规则也一样：都是把各张卡上对应位置的元素做归约。这里，各卡的数据形状和类型保持一致。",
+      "captions": [
+        {
+          "text": "换成二维矩阵，",
+          "startMs": 602.625,
+          "endMs": 1852.625,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "或者更高维的张量，",
+          "startMs": 2076.333,
+          "endMs": 3405.291,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "规则也一样：都是把各张卡上对应位置的元素做归",
+          "startMs": 3655.25,
+          "endMs": 7694.75,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "约。",
+          "startMs": 7694.75,
+          "endMs": 7984.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里，",
+          "startMs": 8578.957999999999,
+          "endMs": 9131.583,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "各卡的数据形状和类型保持一致。",
+          "startMs": 9526.333,
+          "endMs": 12565.791,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1468,
+      "frames": 435
+    },
+    {
+      "id": "uses",
+      "narration": "除了求和，也可以取最大值、最小值，或者计算乘积。数据并行训练中，就可以用全归约汇总各张卡的梯度，同一个位置对应同一个参数的梯度。",
+      "captions": [
+        {
+          "text": "除了求和，",
+          "startMs": 602.625,
+          "endMs": 1563.125,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也可以取最大值、最小值，",
+          "startMs": 1747.375,
+          "endMs": 4234.2080000000005,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "或者计算乘积。",
+          "startMs": 4418.416,
+          "endMs": 5471.041,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "数据并行训练中，",
+          "startMs": 6078.958,
+          "endMs": 7552.666,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就可以用全归约汇总各张卡的梯度，",
+          "startMs": 7776.333,
+          "endMs": 10684.208,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "同一个位置对应同一个参数的梯度。",
+          "startMs": 10947.375,
+          "endMs": 13592.083,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ],
+      "from": 1903,
+      "frames": 466
+    }
+  ]
+}
