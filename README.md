@@ -27,7 +27,7 @@ npm run dev
 | Ring All-Reduce | `E02-Ring-v6` | 待确认 |
 | 双二叉树 All-Reduce | `E02-DoubleTree-v4` | 待确认 |
 
-首次克隆可预览动画和中文字幕。配音在本机生成。[配音和导出命令](video-studio/WORKFLOW.md)
+首次克隆可预览动画和中文字幕。配音在本机生成。[Windows 云希安装与试音](docs/WINDOWS_YUNXI_SETUP.md) · [配音和导出命令](video-studio/WORKFLOW.md)
 
 ## 找讲稿和源码
 

@@ -16,7 +16,7 @@ npm run dev
 
 ## 导出 H100 CUDA
 
-完整配音需要 Windows 上的 PowerShell 7 和 `System.Speech` 可识别的本地 `Microsoft Yunxi` 音色。在 `video-studio` 下运行：
+换电脑后，先按 [Windows 本地云希安装与试音](../docs/WINDOWS_YUNXI_SETUP.md) 配置 x64 PowerShell 7 和 `System.Speech` 可识别的 `Microsoft Yunxi` 音色。试音通过后，在 `video-studio` 下运行：
 
 ```powershell
 node scripts/h100/prepare-connectivity.mjs
