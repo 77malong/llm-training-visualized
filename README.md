@@ -2,7 +2,7 @@
 
 以四台服务器、每台八张 GPU 为例，动画演示训练时数据如何划分和传输，以及各张卡怎样完成一次前向、反向和参数更新。示例用于教学，可以在本地预览，无需 GPU 集群。
 
-- **已实现的动画**：H100 存储层次与 GPU 互连、Send / Recv、All-Reduce、Ring、单树、双树、递归加倍，以及四机八卡 DP 的验证片段。
+- **已实现的动画**：H100 的 CUDA 任务分工、SM 取数和 GPU 互连、Send / Recv、All-Reduce、Ring、单树、双树、递归加倍，以及四机八卡 DP 的验证片段。
 - **课程安排**：11 集，从一次训练 step 和通信基础，讲到 DP、ZeRO/FSDP、TP、PP、SP、CP、EP 和混合并行。其余正片在制作中。
 
 [课程目录](docs/COURSE_PLAN.md) · [通信学习顺序](docs/COMMUNICATION_LEARNING_ORDER.md) · [论文和代码依据](docs/SOURCES.md) · [任务看板](docs/TASKS.md)
@@ -22,6 +22,7 @@ npm run dev
 
 | Composition | 内容 |
 | --- | --- |
+| `E02-H100-Connectivity-Cuda-v6` | 从数组加法讲 Thread、Block 和 Grid，追踪 SM 取数与写回，再拉远到四机八卡通信 |
 | `E02-H100-YunxiLocal-v3` | H100 结构、L1/L2/HBM 读取、SM 里的共享内存，以及多卡互连 |
 | `E02-SendRecv-v1` | 点对点发送与接收 |
 | `E02-AllReduce-v4` | 八张 GPU 按数组位置汇总 |
@@ -30,7 +31,7 @@ npm run dev
 
 首次克隆可直接看动画和字幕。配音文件需要在本机生成，放在 `video-studio/public/generated/`。需要合成语音或导出时，请参照 [制作命令](video-studio/WORKFLOW.md)。
 
-[H100 GPU 整体图](research/h100/architecture-sxm5/01-gpu-overview.png) · [单个 SM 内部图](research/h100/architecture-sxm5/02-sm-detail.png)
+[H100 课程总览图](research/h100/course-map/README.md) · [H100 GPU 整体图](research/h100/architecture-sxm5/01-gpu-overview.png) · [单个 SM 内部图](research/h100/architecture-sxm5/02-sm-detail.png)
 
 ## 许可
 

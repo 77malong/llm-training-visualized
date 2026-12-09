@@ -2,6 +2,42 @@
 
 版本：2026-10-26。勾选表示交付物及验收已完成；未勾选不表示已经执行。课程与时长以 [COURSE_PLAN.md](COURSE_PLAN.md) 为准，证据要求见 [SOURCES.md](SOURCES.md)，共同完成定义见 [PRODUCTION_SPEC.md](PRODUCTION_SPEC.md)。
 
+2026-12-09：同步 H100 CUDA v6 动画源码、讲稿、字幕时间轴、课程结构图和本地配音命令到公开仓库。公开副本通过类型检查和打包，未安装配音素材时成功渲染 v6 的 SM 取数片段及 All-Reduce v4 的关键帧。[预览和制作命令](../video-studio/WORKFLOW.md#预览和导出-h100-cuda-v6)
+
+2026-12-08：导出 H100 CUDA v6 配音优化版。Studio `/E02-H100-Connectivity-Cuda-v6`，MP4、SRT 和检查记录位于 `video-studio/out/E02/h100-connectivity-cuda-v6/`（200.512 秒，1080p / 30 fps）。数字转读法后移除汉字间多余空格，使用原本地云希音色和速率 1。14 个语音片段中 7 个输出改变，其余 7 个 WAV 逐字节一致。92 条字幕文字与 v5 一致，字幕按新语音进度重新对齐，动画按同一句字幕的起点重新配时。完成类型检查、音轨抽样对照、成片关键帧检查和完整解码。配音主观听感待实听。
+
+2026-12-08：按三段重排方案导出 H100 CUDA v5。Studio `/E02-H100-Connectivity-Cuda-v5`，MP4、SRT、语音和媒体检查记录位于 `video-studio/out/E02/h100-connectivity-cuda-v5/`（209.237 秒，1080p / 30 fps）。保留首尾的整卡引入和四机八卡示例。00:26 从第三格跟到 Block 1 的线程 0；01:02 该块落入 SM 2 后，拉远到 TPC、GPC 并回到同一 SM；01:32 演示缓存未命中、控制器读 HBM、寄存器和 FP32 写回；02:02 演示 L2 命中、共享内存同步和复用，再用线性层矩阵乘加说明 Tensor Core。新段以本地 Microsoft 云希速率 1 合成，92 条字幕对照语音进度事件，部分边界以插值估算。类型检查、Studio 预览、24 张成片抽帧、字幕时间轴和整片音视频解码通过。配音听感待实听，画面待用户评审。
+
+2026-12-08：完成 [H100 CUDA 三段重排方案](../video-studio/content/E02/h100-cuda-teaching-plan-v5.md)。GPT‑6.2 Astra 使用高强度推理，抽查 v4 成片并对照 SRT。规划跟踪 Block 1 的线程 0 及第三格，先展示任务分组和调度，再认出 SM／TPC／GPC，最后在同一张局部图里完成读取、计算与写回，并加入共享内存复用和 Tensor Core 的线性层示例。方案含估时、口播片段与技术依据，处于分镜规划阶段。
+
+2026-12-08：导出 H100 CUDA v4，Studio `/E02-H100-Connectivity-Cuda-v4`，成片及 SRT 位于 `video-studio/out/E02/h100-connectivity-cuda-v4/`。约 00:27 先后高亮数组 A 和 B 的整行，随后按列框出同位置的输入，再接线程取数动画。类型、6 张成片关键帧及完整音视频解码通过。重渲局部 GOP，核对 v3 其余 3812 帧、全部配音数据及时间戳和 SRT 一致。画面待用户评审。
+
+2026-12-08：根据 GPT‑6.2 Astra 的审看意见导出 H100 CUDA v3，Studio `/E02-H100-Connectivity-Cuda-v3`，成片、SRT 和媒体检查位于 `video-studio/out/E02/h100-connectivity-cuda-v3/`（135.403 秒，1080p / 30 fps）。Grid 保留两个 Block 的标签，箭头对应 SM 落位，另演示资源充足时一个 SM 可同时驻留两个 Block。四格结果在同一动画段落写回，随后逐列高亮。GPC 放大图标出仅显示两个 TPC。开头跟踪输入从 PCIe 到 HBM，后段跟踪梯度从 HBM 到 PCIe 和网卡，片内路线为功能示意。合并两条短过渡字幕（88 条变 86 条，全文保留），烧录字幕与 SRT 使用相同规则。类型检查、Studio 预览、18 张成片抽帧和完整音视频解码通过，全部 6349 个配音数据包及其时间戳与 v2 一致。配音听感待实听，画面待用户评审。
+
+2026-12-08：导出 H100 CUDA 计算段放大版，Studio `/E02-H100-Connectivity-Cuda-v2`，成片、SRT 和检查记录位于 `video-studio/out/E02/h100-connectivity-cuda-v2/`（135.403 秒，1080p / 30 fps）。计算段铺开为四列，两行输入、四个线程及输出格按位置对齐。逐列演示两个输入汇入线程，再逐列展示和写入对应的输出格。两个 Block 落到 SM 的动画从约 2.7 秒延长至 4.2 秒。类型检查、12 张成片关键帧及完整音视频解码通过。已核对旧版中文音轨的全部数据与时间戳及 SRT 字节一致。等待用户评审。
+
+2026-12-08：导出 H100 的 CUDA 任务分层与四机通信版，Studio `/E02-H100-Connectivity-Cuda`，MP4、SRT、讲稿和检查记录位于 `video-studio/out/E02/h100-connectivity-cuda/`（135.403 秒，1080p / 30 fps）。用两个数组逐项相加，逐列示意 Thread、每两个线程组成一个 Block、一次启动的两个 Block 组成 Grid。两个 Block 整组落到两个 SM，各线程写回对应位置，再展开 TPC、GPC。四机八卡段复用上一版的本地云希音轨和相对时间轴。已通过类型检查，核对 88 条字幕、25 个提示、八张成片关键帧和完整音视频解码。配音尚未完整实听。
+
+2026-12-08：导出 H100 计算分组与四机通信整合版，Studio `/E02-H100-Connectivity-Hierarchy`，MP4、SRT、讲稿和检查记录位于 `video-studio/out/E02/h100-connectivity-hierarchy/`（109.12 秒，1080p / 30 fps）。从单卡总览放大计算区，借逐项加法讲解线程块与 SM、TPC、GPC，随后收回整卡并接上训练网卡和四机八卡通信。沿用本地云希速率 1，四机段配音及相对时间轴核对一致。类型检查、68 条字幕、22 个提示、六张成片关键帧和完整音视频解码通过，尚未完整实听。
+
+2026-12-08：导出 H100 单卡到四机八卡的通信动画，Studio `/E02-H100-Connectivity`，MP4、SRT、讲稿和检查记录位于 `video-studio/out/E02/h100-connectivity-animation/`（74.77 秒，1080p / 30 fps）。以一批训练输入上卡开场，演示 PCIe 到主机与到训练网卡，再拉远，用一块梯度演示 A 机 GPU 3 经 NVSwitch 到本机 GPU 7，以及经两端网卡与 InfiniBand 交换机到 B 机 GPU 0。复用获准的两张静态构图及配色，按支持显存直连的配置演示跨机路径。配音为本地 Microsoft 云希，沿用速率 1。已核对 47 条字幕、12 个提示、六张成片关键帧和音视频完整解码，类型检查通过。配音尚未完整实听，等待用户评审。
+
+2026-12-07：导出 H100 第一幕网卡版和四机八卡静态图，PNG 位于 `video-studio/out/E02/h100-connectivity/`，Studio 为 `/E02-H100-OpeningOverview-v2` 和 `/E02-H100-FourNodeOverview`。单卡图分开标出通往主机和网卡的 PCIe 路径。四机图画出 32 张 GPU，以橙色表示机内 NVLink，以青色虚线区分 GPU 到本机网卡的 PCIe 段，以青色实线表示经网络交换机的机间段。按 NVIDIA 公开资料核对连接关系，检查导出图及分辨率，并通过类型检查。每机只画代表性网卡路径，机间网络简化为一台交换机。待用户评审。
+
+2026-12-07：绘制 H100 第一幕整卡静态稿，Studio `/E02-H100-OpeningOverview`，1080p PNG 位于 `video-studio/out/E02/h100-opening-overview/`。区分芯片内的 L2 与显存控制器，以及通往主机的 PCIe 路径和经 NVSwitch 通往同机另一张卡的 NVLink 路径。已核对 NVIDIA 的 SXM5 规格和 HGX H100 拓扑、通过类型检查并查看导出图。本稿为所有模块展开后的静态画面，待用户评审。
+
+2026-12-07：按用户改稿替换 H100 样片第一幕，重新合成本地云希配音，显存示例改为模型权重、激活和梯度。第二幕复用原音轨、字幕和动画时序。新版 Studio `/E02-H100-OpeningSample-v2`，成片及字幕位于 `video-studio/out/E02/h100-opening-sample-v2/`（56.68 秒，1080p / 30 fps）。类型检查、33 条字幕、成片抽帧和完整解码通过，尚未完整实听。L2、显存控制器、PCIe 和 NVLink 的加入位置及引入顺序已写入 [画面规划](../video-studio/content/E02/h100-opening-screen-plan-v1.md#第一幕增加访存和接口的摆放方案)，处于方案阶段。
+
+2026-12-07：导出 H100 开场与计算层级两幕样片，Studio `/E02-H100-OpeningSample`，成片 `video-studio/out/E02/h100-opening-sample/H100-opening-sample.mp4`（48.77 秒，1080p / 30 fps），附独立字幕、讲稿和检查记录。两幕共用整卡图，从数组相加和线程块分工过渡到 SM、TPC、GPC。先演示每一级的作用，再显示全称和简称。使用本地云希和语音进度事件对齐 29 条字幕，事件之间的时间用插值估算。类型检查、字幕文本和时间码、六张成片关键帧及完整音视频解码已核对。实听和用户评审待完成。
+
+H100 重做第一版：保存 [开场与层级展开画面规划](../video-studio/content/E02/h100-opening-screen-plan-v1.md)，附两张静态样稿。先用中文讲执行单元的作用，再引入流式多处理器（SM）、纹理处理集群（TPC）和 GPU 处理集群（GPC），明确 TPC 的硬件分组与 GPC 内线程块协作的条件。根据反馈在显存区标出 HBM，去掉堆栈内横线，统一总览和放大图的三级配色。图例移到芯片图右上角，底部用三张说明卡标出各层作用。新版静态样稿位于 `video-studio/out/E02/h100-opening-plan-v3/`，版式待审阅。
+
+H100 图解：新增 [H100 SXM5 显卡结构讲解图](../research/h100/course-map/README.md)，同图包含 GPU 和 HBM、SM 四分区、两次读取和机内／跨机连接。依据 NVIDIA 公开架构资料核对，已生成并检查 PNG 和 SVG。
+
+H100 v3 开场对照：在本地 Studio 增加 `/E02-H100-YunxiLocal-v3-Opening`，用紧凑的整卡、SM 局部和服务器接口构图替换首幕的数据访问流程图。显存控制器组以功能示意放在芯片内靠近 HBM 的边缘。已导出 `video-studio/out/E02/h100-lesson-yunxi-v3-opening/H100-lesson-yunxi-v3-opening.mp4`（272.235 秒，1080p / 30 fps），附独立字幕与媒体检查记录。重渲前 500 帧至原片关键帧边界，核对其余 7667 帧的编码数据和时间戳以及整条音轨与 v3 一致。首幕抽帧与完整解码通过。未完整实听，教学观感待用户评审。
+
+GitHub 公开发布：`77malong/llm-training-visualized` 的 `main` 已推送，首个提交 `4403f8f`。从独立发布副本核对了干净安装、类型检查、打包和 H100 无配音抽帧。原创代码采用 PolyForm Noncommercial 1.0.0，原创教学内容采用 CC BY-NC 4.0。发布副本包含源码、文档和原创结构图，音视频导出和第三方资料副本存放于原制作工作区。
+
 2026-12-07：交付 H100 本地云希 v3 样片，Studio `/E02-H100-YunxiLocal-v3`，成片 `video-studio/out/E02/h100-lesson-yunxi-v3/H100-lesson-yunxi-v3.mp4`（约 4 分 32 秒，1080p / 30 fps），同目录有独立字幕和讲稿。同一张图演示 L1/L2 未命中后经显存控制器访问 HBM，以及另一 SM 的 L2 命中。加入 SM 放大镜头、四个处理分区和线程块共享内存的写入、同步和读取。14 段本地云希，其中 5 段重合成；类型检查、123 条字幕、28 个动画提示、代表关键帧视觉核对、1080p 音视频完整解码通过。整片实听和用户验收待完成。见 [v3 制作记录](../video-studio/content/E02/h100-lesson-yunxi-v3-notes.md)。
 
 2026-11-02：保存 [H100 视频优化方案讨论稿](../video-studio/content/E02/h100-video-optimization-plan-2026-11.md)，纳入页面过渡、L1/L2/显存控制器统一讲解、真实架构关系、SM 放大及共享内存演示等方向；方案尚未实施或验收。

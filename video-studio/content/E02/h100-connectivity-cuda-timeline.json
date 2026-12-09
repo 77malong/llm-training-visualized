@@ -1,0 +1,800 @@
+{
+  "fps": 30,
+  "frames": 4062,
+  "voice": "Microsoft Yunxi",
+  "rate": 1,
+  "timing": "Windows SpeakProgress; character times between events are interpolated",
+  "audioOffsetFrames": 6,
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "一张显卡的收发路线",
+      "narration": "一批训练数据准备好了，怎么把它送进显卡？我们跟着这批输入，看看一张 H 一百怎么接数据、怎么做计算。主机准备好的输入，沿粉色这条线传给显卡。这段连接叫 PCI Express，简称 PCIe。数据进卡后，可以先放在左边绿色的高带宽显存里，也就是 HBM。训练用的权重、前向留下的激活、反向算出的梯度，也可以放在这里。右边的图形处理器，也就是 GPU，会让许多计算单元分头做计算。比如，要把这两个数组逐项相加。两边同一位置的数配成一对，一共有四对。每对数交给一个线程，英文叫 Thread。四对数，就用四个线程。把线程分成两组，每组两个。每组就是一个线程块，英文叫 Block。第一块算前两格，第二块算后两格。启动一次加法，这次启动的两个线程块合在一起，就是一个线程网格，英文叫 Grid。GPU 会把整个线程块分给有空闲资源的计算单元。图里两个块各去一个单元，具体分到哪儿，要看当时的调度。这样的计算单元叫流式多处理器，简称 SM。一个块的所有线程都在同一个 SM 上执行。资源够的话，一个 SM 也能同时运行多个块。芯片把两个这样的单元归在一组。这一组叫纹理处理集群，简称 TPC。多个这样的组，又归在芯片上的同一个区域。换成需要协作的计算，如果程序指定线程块集群，集群里的块就会在这个区域一起运行，也能按程序安排交换数据。这个区域叫 GPU 处理集群，简称 GPC。这就是这张 H 一百里计算单元的三层分组。放大看完，我们回到整张卡。反向传播算出梯度后，要是准备发给另一台机器，就看下面这条青色线。支持直接访问显存时，训练网卡可以通过 PCIe 读出这块数据，再把它送上机间网络。把镜头拉远。现在是四台服务器，每台八张卡。还是这块梯度，发给同机的卡和发给另一台机器，分别怎么走？",
+      "from": 0,
+      "frames": 3136,
+      "captions": [
+        {
+          "text": "一批训练数据准备好了，",
+          "startMs": 290,
+          "endMs": 2171,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "怎么把它送进显卡？",
+          "startMs": 2171,
+          "endMs": 3193,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们跟着这批输入，",
+          "startMs": 3193,
+          "endMs": 4323,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "看看一张 H100 怎么接数据、怎么做计算。",
+          "startMs": 4323,
+          "endMs": 7045,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "主机准备好的输入，",
+          "startMs": 7045,
+          "endMs": 8320,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "沿粉色这条线传给显卡。",
+          "startMs": 8320,
+          "endMs": 9995,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这段连接叫 PCI Express，",
+          "startMs": 9995,
+          "endMs": 12110,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "简称 PCIe。",
+          "startMs": 12110,
+          "endMs": 13112,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "数据进卡后，",
+          "startMs": 13112,
+          "endMs": 14109,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "可以先放在左边绿色的高带宽显存里，",
+          "startMs": 14109,
+          "endMs": 16165,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也就是 HBM。",
+          "startMs": 16165,
+          "endMs": 16983,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "训练用的权重、前向留下的激活、反向算出的梯度，",
+          "startMs": 16983,
+          "endMs": 20735,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也可以放在这里。",
+          "startMs": 20735,
+          "endMs": 21603,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "右边的图形处理器，",
+          "startMs": 21603,
+          "endMs": 22881,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也就是 GPU，",
+          "startMs": 22881,
+          "endMs": 23902,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "会让许多计算单元分头做计算。",
+          "startMs": 23902,
+          "endMs": 25977,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "比如，",
+          "startMs": 25977,
+          "endMs": 26745,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "要把这两个数组逐项相加。",
+          "startMs": 26745,
+          "endMs": 28530,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两边同一位置的数配成一对，",
+          "startMs": 28530,
+          "endMs": 30530,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一共有四对。",
+          "startMs": 30530,
+          "endMs": 31425,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每对数交给一个线程，",
+          "startMs": 31425,
+          "endMs": 32886,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "英文叫 Thread。",
+          "startMs": 32886,
+          "endMs": 33858,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "四对数，",
+          "startMs": 33858,
+          "endMs": 34573,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就用四个线程。",
+          "startMs": 34573,
+          "endMs": 35520,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把线程分成两组，",
+          "startMs": 35520,
+          "endMs": 36878,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每组两个。",
+          "startMs": 36878,
+          "endMs": 37717,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每组就是一个线程块，",
+          "startMs": 37717,
+          "endMs": 39161,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "英文叫 Block。",
+          "startMs": 39161,
+          "endMs": 40108,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第一块算前两格，",
+          "startMs": 40108,
+          "endMs": 41406,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "第二块算后两格。",
+          "startMs": 41406,
+          "endMs": 42540,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "启动一次加法，",
+          "startMs": 42540,
+          "endMs": 43593,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这次启动的两个线程块合在一起，",
+          "startMs": 43593,
+          "endMs": 45820,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就是一个线程网格，",
+          "startMs": 45820,
+          "endMs": 46933,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "英文叫 Grid。",
+          "startMs": 46933,
+          "endMs": 47793,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "GPU 会把整个线程块分给有空闲资源的计算单元。",
+          "startMs": 47793,
+          "endMs": 50970,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "图里两个块各去一个单元，",
+          "startMs": 50970,
+          "endMs": 52605,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "具体分到哪儿，",
+          "startMs": 52605,
+          "endMs": 53435,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "要看当时的调度。",
+          "startMs": 53435,
+          "endMs": 54448,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这样的计算单元叫流式多处理器，",
+          "startMs": 54448,
+          "endMs": 56589,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "简称 SM。",
+          "startMs": 56589,
+          "endMs": 57615,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一个块的所有线程都在同一个 SM 上执行。",
+          "startMs": 57615,
+          "endMs": 60311,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "资源够的话，",
+          "startMs": 60311,
+          "endMs": 61349,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "一个 SM 也能同时运行多个块。",
+          "startMs": 61349,
+          "endMs": 63530,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "芯片把两个这样的单元归在一组。",
+          "startMs": 63530,
+          "endMs": 65556,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这一组叫纹理处理集群，",
+          "startMs": 65556,
+          "endMs": 67342,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "简称 TPC。",
+          "startMs": 67342,
+          "endMs": 68398,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "多个这样的组，",
+          "startMs": 68398,
+          "endMs": 69330,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "又归在芯片上的同一个区域。",
+          "startMs": 69330,
+          "endMs": 70942,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "换成需要协作的计算，",
+          "startMs": 70942,
+          "endMs": 72264,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "如果程序指定线程块集群，",
+          "startMs": 72264,
+          "endMs": 74103,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "集群里的块就会在这个区域一起运行，",
+          "startMs": 74103,
+          "endMs": 76735,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "也能按程序安排交换数据。",
+          "startMs": 76735,
+          "endMs": 78662,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这个区域叫 GPU 处理集群，",
+          "startMs": 78662,
+          "endMs": 80785,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "简称 GPC。",
+          "startMs": 80785,
+          "endMs": 81864,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这就是这张 H100 里计算单元的三层分组。",
+          "startMs": 81864,
+          "endMs": 84525,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "放大看完，",
+          "startMs": 84525,
+          "endMs": 85561,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "我们回到整张卡。",
+          "startMs": 85561,
+          "endMs": 86596,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "反向传播算出梯度后，",
+          "startMs": 86596,
+          "endMs": 88221,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "要是准备发给另一台机器，",
+          "startMs": 88221,
+          "endMs": 89804,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就看下面这条青色线。",
+          "startMs": 89804,
+          "endMs": 91174,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "支持直接访问显存时，",
+          "startMs": 91174,
+          "endMs": 92738,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "训练网卡可以通过 PCIe 读出这块数据，",
+          "startMs": 92738,
+          "endMs": 95495,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "再把它送上机间网络。",
+          "startMs": 95495,
+          "endMs": 96840,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把镜头拉远。",
+          "startMs": 96840,
+          "endMs": 97868,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "现在是四台服务器，",
+          "startMs": 97868,
+          "endMs": 99237,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "每台八张卡。",
+          "startMs": 99237,
+          "endMs": 100274,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "还是这块梯度，",
+          "startMs": 100274,
+          "endMs": 101213,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "发给同机的卡和发给另一台机器，",
+          "startMs": 101213,
+          "endMs": 103572,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "分别怎么走？",
+          "startMs": 103572,
+          "endMs": 104228,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "id": "cluster",
+      "title": "同一台机器和跨机器，梯度分别怎么走",
+      "narration": "先看同一台。A 机三号卡把一块梯度沿 NVLink 送到机内交换芯片 NVSwitch。交换芯片再沿 NVLink，把它转给同一台的七号卡。换个目的地，发给 B 机的零号卡。这次，A 机三号卡上的梯度先经 PCIe 到本机网卡。网卡把数据送上网络，这里用 InfiniBand 举例。经过机间交换机，数据到了 B 机的网卡。B 机的网卡再通过 PCIe，把数据写进零号卡的显存。两张卡在同一台机器，就沿橙线走。跨服务器，就接上两边的网卡，走青色这条路。",
+      "from": 3136,
+      "frames": 926,
+      "captions": [
+        {
+          "text": "先看同一台。",
+          "startMs": 384,
+          "endMs": 1398,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "A 机 3 号卡把一块梯度沿 NVLink 送到机内交换芯片 NVSwitch。",
+          "startMs": 1398,
+          "endMs": 5802,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "交换芯片再沿 NVLink，",
+          "startMs": 5802,
+          "endMs": 7646,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把它转给同一台的 7 号卡。",
+          "startMs": 7646,
+          "endMs": 9110,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "换个目的地，",
+          "startMs": 9110,
+          "endMs": 10040,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "发给 B 机的 0 号卡。",
+          "startMs": 10040,
+          "endMs": 11229,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这次，",
+          "startMs": 11229,
+          "endMs": 11856,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "A 机 3 号卡上的梯度先经 PCIe 到本机网卡。",
+          "startMs": 11856,
+          "endMs": 14944,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "网卡把数据送上网络，",
+          "startMs": 14944,
+          "endMs": 16381,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "这里用 InfiniBand 举例。",
+          "startMs": 16381,
+          "endMs": 18196,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "经过机间交换机，",
+          "startMs": 18196,
+          "endMs": 19476,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "数据到了 B 机的网卡。",
+          "startMs": 19476,
+          "endMs": 20678,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "B 机的网卡再通过 PCIe，",
+          "startMs": 20678,
+          "endMs": 22614,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "把数据写进 0 号卡的显存。",
+          "startMs": 22614,
+          "endMs": 24364,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "两张卡在同一台机器，",
+          "startMs": 24364,
+          "endMs": 25946,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就沿橙线走。",
+          "startMs": 25946,
+          "endMs": 26954,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "跨服务器，",
+          "startMs": 26954,
+          "endMs": 27752,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "就接上两边的网卡，",
+          "startMs": 27752,
+          "endMs": 29135,
+          "timestampMs": null,
+          "confidence": null
+        },
+        {
+          "text": "走青色这条路。",
+          "startMs": 29135,
+          "endMs": 30045,
+          "timestampMs": null,
+          "confidence": null
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "opening",
+      "start": 9,
+      "end": 211
+    },
+    {
+      "kind": "host",
+      "start": 211,
+      "end": 393,
+      "action": 250
+    },
+    {
+      "kind": "hbm",
+      "start": 393,
+      "end": 648,
+      "action": 393
+    },
+    {
+      "kind": "compute",
+      "start": 648,
+      "end": 779,
+      "action": 724
+    },
+    {
+      "kind": "assign",
+      "start": 779,
+      "end": 943,
+      "action": 864
+    },
+    {
+      "kind": "thread",
+      "start": 943,
+      "end": 1066,
+      "action": 962,
+      "onward": 1044
+    },
+    {
+      "kind": "block",
+      "start": 1066,
+      "end": 1276,
+      "action": 1082,
+      "onward": 1203
+    },
+    {
+      "kind": "grid",
+      "start": 1276,
+      "end": 1434,
+      "action": 1329,
+      "onward": 1383
+    },
+    {
+      "kind": "schedule",
+      "start": 1434,
+      "end": 1633,
+      "action": 1455,
+      "onward": 1550
+    },
+    {
+      "kind": "sm-name",
+      "start": 1633,
+      "end": 1906,
+      "action": 1669,
+      "onward": 1809
+    },
+    {
+      "kind": "tpc-pair",
+      "start": 1906,
+      "end": 1967,
+      "action": 1919
+    },
+    {
+      "kind": "tpc-name",
+      "start": 1967,
+      "end": 2052,
+      "action": 1980
+    },
+    {
+      "kind": "gpc-group",
+      "start": 2052,
+      "end": 2128,
+      "action": 2103
+    },
+    {
+      "kind": "gpc-exchange",
+      "start": 2128,
+      "end": 2360,
+      "action": 2255,
+      "onward": 2334
+    },
+    {
+      "kind": "gpc-name",
+      "start": 2360,
+      "end": 2456,
+      "action": 2387
+    },
+    {
+      "kind": "counts",
+      "start": 2456,
+      "end": 2536
+    },
+    {
+      "kind": "return-to-card",
+      "start": 2536,
+      "end": 2598,
+      "action": 2570
+    },
+    {
+      "kind": "nic-intro",
+      "start": 2598,
+      "end": 2905,
+      "action": 2812,
+      "onward": 2865
+    },
+    {
+      "kind": "pullback",
+      "start": 2905,
+      "end": 3127,
+      "action": 2905
+    },
+    {
+      "kind": "local-first",
+      "start": 3148,
+      "end": 3310,
+      "action": 3221
+    },
+    {
+      "kind": "local-last",
+      "start": 3310,
+      "end": 3409,
+      "action": 3337
+    },
+    {
+      "kind": "remote-first",
+      "start": 3409,
+      "end": 3584,
+      "action": 3532
+    },
+    {
+      "kind": "remote-network",
+      "start": 3584,
+      "end": 3756,
+      "action": 3584
+    },
+    {
+      "kind": "remote-last",
+      "start": 3756,
+      "end": 3867,
+      "action": 3780
+    },
+    {
+      "kind": "recap",
+      "start": 3867,
+      "end": 4037
+    }
+  ]
+}

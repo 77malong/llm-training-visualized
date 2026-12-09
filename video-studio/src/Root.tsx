@@ -1,3 +1,7 @@
+import {H100OpeningSample, h100OpeningFrames, h100OpeningV2Frames} from './episodes/H100OpeningSample';
+import {H100OpeningOverview,H100OpeningOverviewV2} from './episodes/H100OpeningOverview';
+import {H100FourNodeOverview} from './episodes/H100FourNodeOverview';
+import {H100Connectivity, H100ConnectivityHierarchy, H100ConnectivityCuda, H100ConnectivityCudaV2, H100ConnectivityCudaV3, H100ConnectivityCudaV4, H100ConnectivityCudaV5, H100ConnectivityCudaV6, h100ConnectivityDuration, h100ConnectivityHierarchyDuration, h100ConnectivityCudaDuration, h100CudaTeachingDuration, h100CudaVoiceOptimizedDuration} from './episodes/H100Connectivity';
 import {H100LessonV4} from './episodes/H100LessonV4';
 import h100LessonV4Timeline from '../content/E02/h100-lesson-v4-timeline.json';
 import {H100LessonV5} from './episodes/H100LessonV5';
@@ -74,6 +78,20 @@ import {DoubleTreeSample} from './episodes/DoubleTreeSample';
 import doubleTreeTimeline from '../content/E02/double-tree-v1-timeline.json';
 
 export const RemotionRoot = () => <>
+  <Composition id="E02-H100-Connectivity-Cuda-v6" component={H100ConnectivityCudaV6} width={1920} height={1080} fps={30} durationInFrames={h100CudaVoiceOptimizedDuration}/>
+  <Composition id="E02-H100-Connectivity-Cuda-v5" component={H100ConnectivityCudaV5} width={1920} height={1080} fps={30} durationInFrames={h100CudaTeachingDuration}/>
+  <Composition id="E02-H100-Connectivity-Cuda-v4" component={H100ConnectivityCudaV4} width={1920} height={1080} fps={30} durationInFrames={h100ConnectivityCudaDuration}/>
+  <Composition id="E02-H100-Connectivity-Cuda-v3" component={H100ConnectivityCudaV3} width={1920} height={1080} fps={30} durationInFrames={h100ConnectivityCudaDuration}/>
+  <Composition id="E02-H100-Connectivity-Cuda-v2" component={H100ConnectivityCudaV2} width={1920} height={1080} fps={30} durationInFrames={h100ConnectivityCudaDuration}/>
+  <Composition id="E02-H100-Connectivity-Cuda" component={H100ConnectivityCuda} width={1920} height={1080} fps={30} durationInFrames={h100ConnectivityCudaDuration}/>
+  <Composition id="E02-H100-Connectivity-Hierarchy" component={H100ConnectivityHierarchy} width={1920} height={1080} fps={30} durationInFrames={h100ConnectivityHierarchyDuration}/>
+  <Composition id="E02-H100-Connectivity" component={H100Connectivity} width={1920} height={1080} fps={30} durationInFrames={h100ConnectivityDuration}/>
+  <Still id="E02-H100-OpeningOverview-v2" component={H100OpeningOverviewV2} width={1920} height={1080}/>
+  <Still id="E02-H100-FourNodeOverview" component={H100FourNodeOverview} width={1920} height={1080}/>
+  <Still id="E02-H100-OpeningOverview" component={H100OpeningOverview} width={1920} height={1080}/>
+  <Composition id="E02-H100-OpeningSample-v2" component={H100OpeningSample} width={1920} height={1080} fps={30} durationInFrames={h100OpeningV2Frames} defaultProps={{revised:true}}/>
+  <Composition id="E02-H100-OpeningSample" component={H100OpeningSample} width={1920} height={1080} fps={30} durationInFrames={h100OpeningFrames}/>
+  <Composition id="E02-H100-YunxiLocal-v3-Opening" component={H100LessonYunxiV3} width={1920} height={1080} fps={30} durationInFrames={h100LessonYunxiV3Timeline.frames} defaultProps={{compactOpening:true}}/>
   <Composition id="E02-H100-YunxiLocal-v3" component={H100LessonYunxiV3} width={1920} height={1080} fps={30} durationInFrames={h100LessonYunxiV3Timeline.frames}/>
   <Composition id="E02-H100-YunxiLocal-v2" component={H100LessonYunxiV2} width={1920} height={1080} fps={30} durationInFrames={h100LessonYunxiV2Timeline.frames}/>
   <Composition id="E02-H100-YunxiLocal" component={H100LessonYunxiLocal} width={1920} height={1080} fps={30} durationInFrames={h100LessonYunxiLocalTimeline.frames}/>

@@ -22,6 +22,20 @@ normalize 要求明确输入视频路径；将交付颜色格式统一为 BT.709
 
 Studio 以终端实际输出的地址为准，冲突时选择空闲端口。不按进程名或端口终止任何用户服务。
 
+## 预览和导出 H100 CUDA v6
+
+执行 `npm ci` 和 `npm run dev` 后，在 Studio 选择 `E02-H100-Connectivity-Cuda-v6`。仓库中的时间轴可以直接预览动画和中文字幕。
+
+需要配音时，在 Windows 上准备 PowerShell 7（`pwsh.exe`）和 `System.Speech` 可识别的本地 `Microsoft Yunxi` 音色。在 `video-studio` 下依次运行：
+
+```powershell
+node scripts/prepare-h100-connectivity.mjs --with-cuda
+node scripts/prepare-h100-cuda-v5.mjs --voice-optimized
+npx remotion render E02-H100-Connectivity-Cuda-v6 out/E02/h100-connectivity-cuda-v6/H100.mp4
+```
+
+第一条命令生成 v6 复用的开头和四机通信音轨，第二条生成 CUDA 讲解段的配音和 SRT。WAV 位于 `public/generated/`，SRT 与示例 MP4 位于 `out/E02/h100-connectivity-cuda-v6/`。重新合成时，字幕和动画按本机语音事件重新配时，时间轴文件可能变化。
+
 ## 保留的通用工具
 
 - scripts/tts.py：依据输入 JSON 的 voice、rate、scenes[{id,narration}] 生成带缓存的中文语音与词时间戳。

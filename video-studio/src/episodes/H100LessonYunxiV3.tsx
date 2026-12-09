@@ -4,6 +4,7 @@ import {OptionalAudio} from '../components/OptionalAudio';
 import {Badge,Box,DetailViewV3,OverviewV3,Stage,T,colors,ease} from './H100ArchitectureV3';
 import type {Cue} from './H100ArchitectureV3';
 import {SharedViewV3} from './H100SharedV3';
+import {H100OverviewV10} from './H100OverviewV10';
 import {H100ComputeV10} from './H100ComputeV10';
 import {H100NvlinkV10,H100PcieV10,H100ClusterV10} from './H100InterconnectV10';
 import timeline from '../../content/E02/h100-lesson-yunxi-v3-timeline.json';
@@ -53,11 +54,12 @@ function References(){
  </AbsoluteFill>;
 }
 
-function SceneVisual({scene,frame,fps}:{scene:Scene;frame:number;fps:number}){
+function SceneVisual({scene,frame,fps,compactOpening}:{scene:Scene;frame:number;fps:number;compactOpening:boolean}){
  const cue=(kind:string)=>event(kind,frame);
  const local=frame-scene.from;
  switch(scene.id){
-  case 'intro': case 'sm': case 'memory': return <OverviewV3 mode={scene.id} cue={cue}/>;
+  case 'intro': return compactOpening?<H100OverviewV10 compactOpening/>:<OverviewV3 mode="intro" cue={cue}/>;
+  case 'sm': case 'memory': return <OverviewV3 mode={scene.id} cue={cue}/>;
   case 'hbm': {
    const items=['模型参数','激活','梯度','输入数据','优化器状态'];
    const at=local*1000/fps;
@@ -82,7 +84,7 @@ function SceneVisual({scene,frame,fps}:{scene:Scene;frame:number;fps:number}){
  }
 }
 
-function Picture(){
+function Picture({compactOpening}:{compactOpening:boolean}){
  const frame=useCurrentFrame(),{fps}=useVideoConfig();
  const index=timeline.scenes.findIndex(scene=>frame>=scene.from&&frame<scene.from+scene.frames);
  const scene=timeline.scenes[index];
@@ -91,8 +93,8 @@ function Picture(){
  const showPrevious=previous&&incoming<1;
  const layer=(view:ReactNode,opacity:number)=><AbsoluteFill style={{opacity}}>{view}</AbsoluteFill>;
  return <AbsoluteFill style={{background:'#f6f9fc'}}>
-  {showPrevious&&<SceneVisual scene={previous} frame={scene.from-1} fps={fps}/>}
-  {layer(<SceneVisual scene={scene} frame={frame} fps={fps}/>,incoming)}
+  {showPrevious&&<SceneVisual scene={previous} frame={scene.from-1} fps={fps} compactOpening={compactOpening}/>}
+  {layer(<SceneVisual scene={scene} frame={frame} fps={fps} compactOpening={compactOpening}/>,incoming)}
  </AbsoluteFill>;
 }
 
@@ -108,8 +110,8 @@ function Captions(){
  </AbsoluteFill>;
 }
 
-export const H100LessonYunxiV3=()=> <AbsoluteFill>
- <Picture/>
+export const H100LessonYunxiV3=({compactOpening=false}:{compactOpening?:boolean})=> <AbsoluteFill>
+ <Picture compactOpening={compactOpening}/>
  <Captions/>
  {timeline.scenes.map(scene=><Sequence key={scene.id} name={scene.id} from={scene.from+6} durationInFrames={scene.frames-6}>
   <OptionalAudio file={`generated/E02-H100-YunxiLocalV3/${scene.id}.wav`}/>
