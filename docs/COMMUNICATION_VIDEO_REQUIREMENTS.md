@@ -102,10 +102,9 @@
 ## 可追溯记录
 
 - [项目约定](../AGENTS.md)
-- [两元素修订与固定代码解释](../video-studio/content/E02/two-value-revision.md)
-- [论文与代码核查范围](../video-studio/content/E02/evidence-revisions.md)
-- [逻辑拓扑开场](../video-studio/content/E02/logical-topology-intros.md)
-- [基础 All-Reduce 逐格回填](../video-studio/content/E02/allreduce-v4.md)
-- [通信操作初版分镜](../video-studio/content/E02/storyboard-v2.md)：历史草案；其中统一保留两套输入/输出槽、恒定定位图等不自动成为所有新样片的强制布局，应服从后续精简画面反馈。
+- [两元素修订与固定代码解释](../video-studio/content/E02/communication/two-value-revision.md)
+- [论文与代码核查范围](../video-studio/content/E02/communication/evidence-revisions.md)
+- [基础 All-Reduce 逐格回填](../video-studio/content/E02/communication/allreduce-v4.md)
+- [通信专题分镜参考](../video-studio/content/E02/communication/overview-storyboard.md)
 - [小白debug研究记录](REFERENCE_STUDY_XIAOBAIDEBUG.md)
 - [口播约定](NARRATION_STYLE.md)

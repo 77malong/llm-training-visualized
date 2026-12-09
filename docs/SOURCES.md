@@ -50,7 +50,7 @@ P01–P09 当前均为“元信息已核对，全文与动画映射待完成”�
 
 ## 正确性核对层次
 
-2026-10-27 通信算法样片补充：单树、Ring、双二叉树的正式期刊论文、固定NCCL代码、逐项主张与教学边界见 [三种 All-Reduce 修订依据](../video-studio/content/E02/evidence-revisions.md)。论文分别为 Thakur et al.（IJHPCA 2005）、Patarasuk & Yuan（JPDC 2009）、Sanders et al.（Parallel Computing 2009）；固定NCCL commit为 `3e46c089f4ae4732722a419eb6096aead7e47a30`。单树/环形已读取相关作者版章节；双树论文仅核对公开摘要与出版记录，工程解释补充核对官方说明和固定代码。三部视频均有来源栏与片尾出处页，不把文献中的树拓扑或性能模型直接当作实际八卡配置。
+2026-10-27 通信算法样片补充：单树、Ring、双二叉树的正式期刊论文、固定NCCL代码、逐项主张与教学边界见 [三种 All-Reduce 修订依据](../video-studio/content/E02/communication/evidence-revisions.md)。论文分别为 Thakur et al.（IJHPCA 2005）、Patarasuk & Yuan（JPDC 2009）、Sanders et al.（Parallel Computing 2009）；固定NCCL commit为 `3e46c089f4ae4732722a419eb6096aead7e47a30`。单树/环形已读取相关作者版章节；双树论文仅核对公开摘要与出版记录，工程解释补充核对官方说明和固定代码。三部视频均有来源栏与片尾出处页，不把文献中的树拓扑或性能模型直接当作实际八卡配置。
 
 1. 论文：算法语义、数学关系、适用条件。
 2. 固定源码：执行次序、分组、后端和配置限制。

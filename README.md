@@ -2,10 +2,7 @@
 
 以四台服务器、每台八张 GPU 为例，动画演示训练时数据如何划分和传输，以及各张卡怎样完成一次前向、反向和参数更新。示例用于教学，可以在本地预览，无需 GPU 集群。
 
-- **已实现的动画**：H100 的 CUDA 任务分工、SM 取数和 GPU 互连、Send / Recv、All-Reduce、Ring、单树、双树、递归加倍，以及四机八卡 DP 的验证片段。
-- **课程安排**：11 集，从一次训练 step 和通信基础，讲到 DP、ZeRO/FSDP、TP、PP、SP、CP、EP 和混合并行。其余正片在制作中。
-
-[课程目录](docs/COURSE_PLAN.md) · [通信学习顺序](docs/COMMUNICATION_LEARNING_ORDER.md) · [论文和代码依据](docs/SOURCES.md) · [任务看板](docs/TASKS.md)
+课程共 11 集，从一次训练 step 和通信基础，讲到 DP、ZeRO/FSDP、TP、PP、SP、CP、EP 和混合并行。[课程目录](docs/COURSE_PLAN.md) · [通信学习顺序](docs/COMMUNICATION_LEARNING_ORDER.md) · [论文和代码依据](docs/SOURCES.md)
 
 ## 本地预览
 
@@ -18,20 +15,28 @@ npm run check
 npm run dev
 ~~~
 
-在浏览器打开终端打印的 Remotion Studio 地址。可以从以下 Composition 开始：
+打开终端打印的 Remotion Studio 地址。左侧按主题分组，每个主题提供一条动画预览。
 
-| Composition | 内容 |
-| --- | --- |
-| `E02-H100-Connectivity-Cuda-v6` | 从数组加法讲 Thread、Block 和 Grid，追踪 SM 取数与写回，再拉远到四机八卡通信 |
-| `E02-H100-YunxiLocal-v3` | H100 结构、L1/L2/HBM 读取、SM 里的共享内存，以及多卡互连 |
-| `E02-SendRecv-v1` | 点对点发送与接收 |
-| `E02-AllReduce-v4` | 八张 GPU 按数组位置汇总 |
-| `E02-RecursiveDoubling-v1` | 八卡全归约的递归加倍算法 |
-| `E03-P00` | 四机八卡数据并行的完整训练 step 验证片段 |
+| 主题 | Studio 入口 | 状态 |
+| --- | --- | --- |
+| H100 硬件与 CUDA | `E02-H100-Connectivity-Cuda-v6` | 待确认 |
+| Send / Recv | `E02-SendRecv-v1` | 待确认 |
+| All-Reduce 逐格汇总 | `E02-AllReduce-v4` | 已确认 |
+| 单树 All-Reduce | `E02-Tree-v5` | 待确认 |
+| 递归加倍 | `E02-RecursiveDoubling-v1` | 待确认 |
+| Ring All-Reduce | `E02-Ring-v6` | 待确认 |
+| 双二叉树 All-Reduce | `E02-DoubleTree-v4` | 待确认 |
 
-首次克隆可直接看动画和字幕。配音文件需要在本机生成，放在 `video-studio/public/generated/`。需要合成语音或导出时，请参照 [制作命令](video-studio/WORKFLOW.md)。
+首次克隆可预览动画和中文字幕。配音在本机生成。[配音和导出命令](video-studio/WORKFLOW.md)
 
-[H100 课程总览图](research/h100/course-map/README.md) · [H100 GPU 整体图](research/h100/architecture-sxm5/01-gpu-overview.png) · [单个 SM 内部图](research/h100/architecture-sxm5/02-sm-detail.png)
+## 找讲稿和源码
+
+- `docs/` 存放课程计划、制作规范和任务看板。[任务看板](docs/TASKS.md)
+- `video-studio/content/` 按集存放讲稿、字幕时间轴和算法依据。[H100 分镜](video-studio/content/E02/h100/storyboard.md) · [通信资料](video-studio/content/E02/communication/) · [DP 讲稿](video-studio/content/E03/narration.md)
+- `video-studio/src/episodes/` 按主题存放动画，通用显卡外观在 `src/components/`。
+- `research/` 存放技术依据、架构图和静态验证工具。[H100 课程总览图](research/h100/course-map/README.md) · [芯片及 SM 细节图](research/h100/architecture-sxm5/README.md)
+
+后续更新沿用同一主题入口，旧稿可以从 Git 提交记录找回。[整理前的快照](https://github.com/77malong/llm-training-visualized/tree/dbb722f056a8281c26c22cb14d097cb70393cae7)
 
 ## 许可
 

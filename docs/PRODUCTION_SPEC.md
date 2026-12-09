@@ -16,8 +16,8 @@
 - GPU 身份始终跟随卡片移动。转为环或树时维持完整标题栏，不变成另一种卡片。
 - 允许随镜头调整尺寸、排列和数据格数量。青色用于归约/部分和，橙色用于结果分发；状态通过边框与数值颜色强调，标题栏颜色保持一致。
 - 卡内加法不得被标题栏遮挡；数值更新、完整数组和回填位置必须保持可读。
-- 当前通信视频 AllReduceV4、RingSampleV3、TreeSampleV2 和 TopologyIntro 共用组件。历史草稿及已确认快照作为版本记录保留，后续制作不得复制旧卡片实现。
-- 统一版视频输出到 `out/E02/allreduce-v4-unified/`、`ring-v3-unified/`、`tree-v2-unified/`。旁白、字幕与算法事件沿用对应版本。
+- 通信动画统一复用显卡组件。公开 Studio 为每个主题登记一条预览，历史制作记录通过 Git 提交回看。
+- 生成的配音和视频输出至制作目录，保持字幕、旁白和算法事件同步。
 
 ## 目录和交付物
 
@@ -33,7 +33,8 @@ video-studio/content/E##/
   narration.md                     旁白、读音、停顿和术语解释
   storyboard.json                  镜头与事件、画面重点、字幕安全区
   events.json                      完整 step 的可验证事件
-video-studio/src/episodes/E##/      对应 Remotion 实现
+  h100/、communication/            E02 下的主题资料目录
+video-studio/src/episodes/         按主题存放 Remotion 实现
 video-studio/src/components/        后续共享拓扑、张量、时间轴等组件
 video-studio/public/generated/E##/ 后续音频与动画素材
 video-studio/out/E##/              MP4、SRT、封面、报告、检查帧

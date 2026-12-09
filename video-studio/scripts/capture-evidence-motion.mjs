@@ -1,5 +1,0 @@
-import fs from 'node:fs';import path from 'node:path';import net from 'node:net';
-import {bundle} from '@remotion/bundler';import {selectComposition,renderStill} from '@remotion/renderer';import {root,findBrowser} from './lib.mjs';
-const serveUrl=await bundle({entryPoint:path.join(root,'src/index.ts'),publicDir:path.join(root,'public')}),browserExecutable=findBrowser();
-const port=await new Promise(resolve=>{const s=net.createServer();s.listen(0,'127.0.0.1',()=>{const p=s.address().port;s.close(()=>resolve(p));});});
-for(const [version,id]of [['tree-v3','E02-Tree-v3'],['ring-v4','E02-Ring-v4'],['double-tree-v2','E02-DoubleTree-v2']]){const t=JSON.parse(fs.readFileSync(`content/E02/${version}-timeline.json`)),composition=await selectComposition({serveUrl,id,browserExecutable,port});for(const phase of ['reduce','copy']){const e=t.events.find(e=>e.phase===phase);await renderStill({serveUrl,composition,browserExecutable,port,frame:Math.floor((e.start+e.arrive)/2),output:path.join(root,`out/E02/${version}/${phase}-motion.png`)});}}

@@ -33,11 +33,7 @@
     "normalize": "node scripts/normalize.mjs",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc",
-    "prepare:e03": "node scripts/prepare-e03.mjs",
-    "frames:e03": "node scripts/render-e03.mjs --stills",
-    "render:e03": "node scripts/render-e03.mjs",
-    "make:e03": "node scripts/make-e03.mjs"
+    "lint": "eslint src && tsc"
   },
   "allowScripts": {
     "esbuild": false
